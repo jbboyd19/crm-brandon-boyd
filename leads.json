@@ -27664,7 +27664,27 @@
       "addedAt": "2026-11-30T15:03:43.480Z",
       "prospectSourceId": "prospect-muab66jz-ho0nwp",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx3eg71lq1gpc7zspzh",
+      "name": "Darrell Wilkerson Darrell Wilkerson",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/darrell.wilkerson1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T15:04:55.977Z",
+      "prospectSourceId": "prospect-muab66jz-darxlg",
+      "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
     }
   ],
-  "lastUpdated": "2026-11-30T15:03:43.481Z"
+  "lastUpdated": "2026-11-30T15:04:55.977Z"
 }
