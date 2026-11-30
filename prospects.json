@@ -10451,10 +10451,12 @@
       "name": "Darren Caver Darren Caver",
       "social": "https://facebook.com/Mr.Caver",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.159Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx3ek6y707ndwhy8i4we",
+      "convertedAt": "2026-11-30T15:08:02.479Z"
     },
     {
       "id": "prospect-muab66jz-emuaxd",
@@ -48929,5 +48931,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-11-30T15:07:45.394Z"
+  "lastUpdated": "2026-11-30T15:08:04.441Z"
 }
