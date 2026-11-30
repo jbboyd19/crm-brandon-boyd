@@ -10353,10 +10353,12 @@
       "name": "Darrell Bussell Darrell Bussell",
       "social": "https://facebook.com/dahhreall",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.159Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx3ecuavpshqg02sttb",
+      "convertedAt": "2026-11-30T15:02:19.495Z"
     },
     {
       "id": "prospect-muab66jz-ztbv9v",
@@ -48915,5 +48917,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-11-30T15:02:01.430Z"
+  "lastUpdated": "2026-11-30T15:02:20.852Z"
 }
