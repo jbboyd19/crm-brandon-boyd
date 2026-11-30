@@ -27464,7 +27464,27 @@
       "addedAt": "2026-11-27T14:05:12.022Z",
       "prospectSourceId": "prospect-muab66jz-bkkc94",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx3e9oaht8crwnv9ht",
+      "name": "Dany Meraz Dany Meraz",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dany.meraz.71",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T14:59:51.737Z",
+      "prospectSourceId": "prospect-muab66jz-91xrra",
+      "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
     }
   ],
-  "lastUpdated": "2026-11-27T14:05:12.022Z"
+  "lastUpdated": "2026-11-30T14:59:51.737Z"
 }
