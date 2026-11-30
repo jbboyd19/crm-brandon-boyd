@@ -10437,10 +10437,12 @@
       "name": "Darren Bradford Darren Bradford",
       "social": "https://facebook.com/darren.bradford.71",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.159Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx3ejs6r8m43czqty9p",
+      "convertedAt": "2026-11-30T15:07:43.347Z"
     },
     {
       "id": "prospect-muab66jz-sue6y0",
@@ -48927,5 +48929,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-11-30T15:07:20.361Z"
+  "lastUpdated": "2026-11-30T15:07:45.394Z"
 }
