@@ -27724,7 +27724,27 @@
       "addedAt": "2026-11-30T15:07:18.748Z",
       "prospectSourceId": "prospect-muab66jz-u5gcy5",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx3ejs6r8m43czqty9p",
+      "name": "Darren Bradford Darren Bradford",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/darren.bradford.71",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T15:07:43.347Z",
+      "prospectSourceId": "prospect-muab66jz-3h3j3d",
+      "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
     }
   ],
-  "lastUpdated": "2026-11-30T15:07:18.748Z"
+  "lastUpdated": "2026-11-30T15:07:43.348Z"
 }
