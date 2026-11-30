@@ -27544,7 +27544,27 @@
       "addedAt": "2026-11-30T15:00:59.282Z",
       "prospectSourceId": "prospect-muab66jz-r4daoj",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx3ebm0kkazx6y0tlof",
+      "name": "Darius Adams Darius Adams",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dariusjadams",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T15:01:22.100Z",
+      "prospectSourceId": "prospect-muab66jz-pt8i62",
+      "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
     }
   ],
-  "lastUpdated": "2026-11-30T15:00:59.282Z"
+  "lastUpdated": "2026-11-30T15:01:22.101Z"
 }
