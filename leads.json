@@ -27644,7 +27644,27 @@
       "addedAt": "2026-11-30T15:03:03.599Z",
       "prospectSourceId": "prospect-muab66jz-ztbv9v",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx3een3sgooyq7pkvl6",
+      "name": "Darrell Nation Darrell Nation",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/darrell.nation.1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T15:03:43.480Z",
+      "prospectSourceId": "prospect-muab66jz-ho0nwp",
+      "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
     }
   ],
-  "lastUpdated": "2026-11-30T15:03:03.599Z"
+  "lastUpdated": "2026-11-30T15:03:43.481Z"
 }
