@@ -27484,7 +27484,27 @@
       "addedAt": "2026-11-30T14:59:51.737Z",
       "prospectSourceId": "prospect-muab66jz-91xrra",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx3eadpotttlxlwyev",
+      "name": "Daphnis Hellebuyck Daphnis Hellebuyck",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/daphnis.hellebuyck",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T15:00:24.684Z",
+      "prospectSourceId": "prospect-muab66jz-os93ut",
+      "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
     }
   ],
-  "lastUpdated": "2026-11-30T14:59:51.737Z"
+  "lastUpdated": "2026-11-30T15:00:24.685Z"
 }
