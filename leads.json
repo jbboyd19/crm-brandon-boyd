@@ -27604,7 +27604,27 @@
       "addedAt": "2026-11-30T15:01:59.962Z",
       "prospectSourceId": "prospect-muab66jz-06bt2v",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx3ecuavpshqg02sttb",
+      "name": "Darrell Bussell Darrell Bussell",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dahhreall",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T15:02:19.495Z",
+      "prospectSourceId": "prospect-muab66jz-ugg4n1",
+      "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
     }
   ],
-  "lastUpdated": "2026-11-30T15:01:59.962Z"
+  "lastUpdated": "2026-11-30T15:02:19.495Z"
 }
