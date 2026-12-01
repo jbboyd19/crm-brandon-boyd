@@ -10619,10 +10619,12 @@
       "name": "Dauda Inusa Dauda Inusa",
       "social": "https://facebook.com/prince.inusa.3",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx4u7bm7neayxey9a0k",
+      "convertedAt": "2026-12-01T15:13:42.032Z"
     },
     {
       "id": "prospect-muab66k0-9kmvh3",
@@ -48917,5 +48919,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-01T15:13:25.061Z"
+  "lastUpdated": "2026-12-01T15:13:43.525Z"
 }
