@@ -10563,10 +10563,12 @@
       "name": "Darryl Jackson Darryl Jackson",
       "social": "https://facebook.com/darrylkjacksonjr",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.159Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx4u4y3jjqeehizwkz",
+      "convertedAt": "2026-12-01T15:11:51.200Z"
     },
     {
       "id": "prospect-muab66jz-mf5067",
@@ -48933,5 +48935,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-01T15:08:25.059Z"
+  "lastUpdated": "2026-12-01T15:11:53.240Z"
 }
