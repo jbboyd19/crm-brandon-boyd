@@ -28044,7 +28044,27 @@
       "addedAt": "2026-12-01T15:15:15.512Z",
       "prospectSourceId": "prospect-muab66k0-mxp18p",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx4u9pfiqmyjm3unib",
+      "name": "Dave Campbell Dave Campbell",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dave.campbell.399041",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T15:15:33.246Z",
+      "prospectSourceId": "prospect-muab66k0-5hzr7z",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-01T15:15:15.512Z"
+  "lastUpdated": "2026-12-01T15:15:33.246Z"
 }
