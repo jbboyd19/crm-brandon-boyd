@@ -10661,10 +10661,12 @@
       "name": "Dave Campbell Dave Campbell",
       "social": "https://facebook.com/dave.campbell.399041",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx4u9pfiqmyjm3unib",
+      "convertedAt": "2026-12-01T15:15:33.246Z"
     },
     {
       "id": "prospect-muab66k0-0d0je7",
@@ -48887,5 +48889,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-01T15:15:17.594Z"
+  "lastUpdated": "2026-12-01T15:15:35.102Z"
 }
