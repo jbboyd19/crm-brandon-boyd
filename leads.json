@@ -27924,7 +27924,27 @@
       "addedAt": "2026-12-01T15:11:51.199Z",
       "prospectSourceId": "prospect-muab66jz-ilaaym",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx4u5jw8qby001yholf",
+      "name": "Darwin Jerez Darwin Jerez",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/darwin.jerez77",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T15:12:19.448Z",
+      "prospectSourceId": "prospect-muab66k0-dcu9g6",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-01T15:11:51.200Z"
+  "lastUpdated": "2026-12-01T15:12:19.449Z"
 }
