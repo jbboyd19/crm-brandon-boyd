@@ -27844,7 +27844,27 @@
       "addedAt": "2026-12-01T15:07:24.116Z",
       "prospectSourceId": "prospect-muab66jz-xi2cyf",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx4tzmcpz76kcoa73qh",
+      "name": "Darrian Brown Darrian Brown",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/darrian.brown.52",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T15:07:42.697Z",
+      "prospectSourceId": "prospect-muab66jz-iij0by",
+      "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
     }
   ],
-  "lastUpdated": "2026-12-01T15:07:24.116Z"
+  "lastUpdated": "2026-12-01T15:07:42.698Z"
 }
