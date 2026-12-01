@@ -28004,7 +28004,27 @@
       "addedAt": "2026-12-01T15:13:42.032Z",
       "prospectSourceId": "prospect-muab66k0-si41md",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx4u80rq3ddttxusvzp",
+      "name": "Dave Anderson Dave Anderson",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/korpreal",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T15:14:14.630Z",
+      "prospectSourceId": "prospect-muab66k0-cpsbvk",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-01T15:13:42.032Z"
+  "lastUpdated": "2026-12-01T15:14:14.630Z"
 }
