@@ -10641,18 +10641,6 @@
       "convertedAt": "2026-12-01T15:14:14.630Z"
     },
     {
-      "id": "prospect-muab66k0-9a06v7",
-      "firstName": "Dave Billings",
-      "lastName": "Dave Billings",
-      "name": "Dave Billings Dave Billings",
-      "social": "https://facebook.com/DaveBillings25",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-mxp18p",
       "firstName": "Dave C. Prosser",
       "lastName": "Dave C. Prosser",
@@ -48897,5 +48885,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-01T15:14:34.795Z"
+  "lastUpdated": "2026-12-01T15:14:48.929Z"
 }
