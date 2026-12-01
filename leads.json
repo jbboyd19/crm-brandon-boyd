@@ -27864,7 +27864,27 @@
       "addedAt": "2026-12-01T15:07:42.697Z",
       "prospectSourceId": "prospect-muab66jz-iij0by",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx4u03uyvquwe05idvl",
+      "name": "Darrin Farley Darrin Farley",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/darrin.farley",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T15:08:05.386Z",
+      "prospectSourceId": "prospect-muab66jz-jdmzlp",
+      "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
     }
   ],
-  "lastUpdated": "2026-12-01T15:07:42.698Z"
+  "lastUpdated": "2026-12-01T15:08:05.387Z"
 }
