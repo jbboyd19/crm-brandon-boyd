@@ -10507,10 +10507,12 @@
       "name": "Darren Skingle Darren Skingle",
       "social": "https://facebook.com/darren.skingle",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.159Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx4tz80j3gldq0996xl",
+      "convertedAt": "2026-12-01T15:07:24.116Z"
     },
     {
       "id": "prospect-muab66jz-iij0by",
@@ -48925,5 +48927,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-01T15:07:01.601Z"
+  "lastUpdated": "2026-12-01T15:07:25.458Z"
 }
