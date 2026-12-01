@@ -10577,10 +10577,12 @@
       "name": "Darwin Jerez Darwin Jerez",
       "social": "https://facebook.com/darwin.jerez77",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx4u5jw8qby001yholf",
+      "convertedAt": "2026-12-01T15:12:19.448Z"
     },
     {
       "id": "prospect-muab66k0-qms6w1",
@@ -48923,5 +48925,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-01T15:12:04.963Z"
+  "lastUpdated": "2026-12-01T15:12:20.885Z"
 }
