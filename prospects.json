@@ -10521,10 +10521,12 @@
       "name": "Darrian Brown Darrian Brown",
       "social": "https://facebook.com/darrian.brown.52",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.159Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx4tzmcpz76kcoa73qh",
+      "convertedAt": "2026-12-01T15:07:42.698Z"
     },
     {
       "id": "prospect-muab66jz-jdmzlp",
@@ -48927,5 +48929,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-01T15:07:25.458Z"
+  "lastUpdated": "2026-12-01T15:07:44.914Z"
 }
