@@ -27824,7 +27824,27 @@
       "addedAt": "2026-12-01T15:06:59.216Z",
       "prospectSourceId": "prospect-muab66jz-ff99fl",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx4tz80j3gldq0996xl",
+      "name": "Darren Skingle Darren Skingle",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/darren.skingle",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T15:07:24.116Z",
+      "prospectSourceId": "prospect-muab66jz-xi2cyf",
+      "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
     }
   ],
-  "lastUpdated": "2026-12-01T15:06:59.216Z"
+  "lastUpdated": "2026-12-01T15:07:24.116Z"
 }
