@@ -27964,7 +27964,27 @@
       "addedAt": "2026-12-01T15:12:36.031Z",
       "prospectSourceId": "prospect-muab66k0-qms6w1",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx4u68s34p9pqq3ll8b",
+      "name": "Daryn Meredith Daryn Meredith",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/darynmeredith",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T15:12:51.699Z",
+      "prospectSourceId": "prospect-muab66k0-bnx0oy",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-01T15:12:36.031Z"
+  "lastUpdated": "2026-12-01T15:12:51.699Z"
 }
