@@ -10571,18 +10571,6 @@
       "convertedAt": "2026-12-01T15:11:51.200Z"
     },
     {
-      "id": "prospect-muab66jz-mf5067",
-      "firstName": "Darshvir Gill",
-      "lastName": "Darshvir Gill",
-      "name": "Darshvir Gill Darshvir Gill",
-      "social": "https://facebook.com/darshvir.gill",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-dcu9g6",
       "firstName": "Darwin Jerez",
       "lastName": "Darwin Jerez",
@@ -48935,5 +48923,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-01T15:11:53.240Z"
+  "lastUpdated": "2026-12-01T15:12:04.963Z"
 }
