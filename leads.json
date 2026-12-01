@@ -27804,7 +27804,27 @@
       "addedAt": "2026-12-01T15:05:46.233Z",
       "prospectSourceId": "prospect-muab66jz-9f3sbs",
       "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
+    },
+    {
+      "id": "mx4tyosw7lvsc440g1u",
+      "name": "Darren Reed Darren Reed",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/darren.reed.370",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T15:06:59.216Z",
+      "prospectSourceId": "prospect-muab66jz-ff99fl",
+      "prospectUploadedAt": "2026-09-20T21:08:26.159Z"
     }
   ],
-  "lastUpdated": "2026-12-01T15:05:46.234Z"
+  "lastUpdated": "2026-12-01T15:06:59.216Z"
 }
