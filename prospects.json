@@ -10473,18 +10473,6 @@
       "convertedAt": "2026-12-01T15:02:39.902Z"
     },
     {
-      "id": "prospect-muab66jz-2kqj7c",
-      "firstName": "Darren Kelly",
-      "lastName": "Darren Kelly",
-      "name": "Darren Kelly Darren Kelly",
-      "social": "https://facebook.com/darren.kelly.5680",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.159Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66jz-9f3sbs",
       "firstName": "Darren Ramsden",
       "lastName": "Darren Ramsden",
@@ -48933,5 +48921,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-01T15:02:41.914Z"
+  "lastUpdated": "2026-12-01T15:05:12.146Z"
 }
