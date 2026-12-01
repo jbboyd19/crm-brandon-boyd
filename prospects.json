@@ -10641,18 +10641,6 @@
       "convertedAt": "2026-12-01T15:14:14.630Z"
     },
     {
-      "id": "prospect-muab66k0-ru8t6c",
-      "firstName": "Dave Bailey",
-      "lastName": "Dave Bailey",
-      "name": "Dave Bailey Dave Bailey",
-      "social": "https://facebook.com/kryptokingDave",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-9a06v7",
       "firstName": "Dave Billings",
       "lastName": "Dave Billings",
@@ -48909,5 +48897,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-01T15:14:16.738Z"
+  "lastUpdated": "2026-12-01T15:14:34.795Z"
 }
