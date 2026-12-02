@@ -10731,10 +10731,12 @@
       "name": "Dave Smith Dave Smith",
       "social": "https://facebook.com/Dsmith247",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx6ewyycjf8jr1akut",
+      "convertedAt": "2026-12-02T17:41:17.172Z"
     },
     {
       "id": "prospect-muab66k0-8bzd6i",
@@ -48873,5 +48875,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:41:00.355Z"
+  "lastUpdated": "2026-12-02T17:41:18.540Z"
 }
