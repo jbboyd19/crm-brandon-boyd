@@ -10857,10 +10857,12 @@
       "name": "David Burrell David Burrell",
       "social": "https://facebook.com/BurrellDavid",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx6fdzd81cyiojt9h87",
+      "convertedAt": "2026-12-02T17:54:30.860Z"
     },
     {
       "id": "prospect-muab66k0-sfopuc",
@@ -48879,5 +48881,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:54:03.685Z"
+  "lastUpdated": "2026-12-02T17:54:32.495Z"
 }
