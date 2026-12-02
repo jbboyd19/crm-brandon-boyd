@@ -10717,10 +10717,12 @@
       "name": "Dave Ober Dave Ober",
       "social": "https://facebook.com/daveober.team",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx6evxaurwe21svmq9h",
+      "convertedAt": "2026-12-02T17:40:28.374Z"
     },
     {
       "id": "prospect-muab66k0-rrs9s1",
@@ -48895,5 +48897,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:40:06.154Z"
+  "lastUpdated": "2026-12-02T17:40:30.016Z"
 }
