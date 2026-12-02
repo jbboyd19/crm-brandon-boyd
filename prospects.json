@@ -10815,10 +10815,12 @@
       "name": "David Brubaker David Brubaker",
       "social": "https://facebook.com/david.brubaker.948",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx6f8yv0wn6dtloq2e",
+      "convertedAt": "2026-12-02T17:50:36.924Z"
     },
     {
       "id": "prospect-muab66k0-vusy59",
@@ -48873,5 +48875,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:48:45.444Z"
+  "lastUpdated": "2026-12-02T17:50:38.897Z"
 }
