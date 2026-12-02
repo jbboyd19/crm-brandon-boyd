@@ -28104,7 +28104,27 @@
       "addedAt": "2026-12-02T17:39:40.726Z",
       "prospectSourceId": "prospect-muab66k0-wmi247",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx6evf709g86btf2syn",
+      "name": "Dave McPherson Dave McPherson",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/mrdavemcpherson",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:40:04.908Z",
+      "prospectSourceId": "prospect-muab66k0-3ur0ov",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:39:40.727Z"
+  "lastUpdated": "2026-12-02T17:40:04.909Z"
 }
