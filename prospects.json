@@ -10759,10 +10759,12 @@
       "name": "David Bass David Bass",
       "social": "https://facebook.com/david.bass.9210",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx6ezvz0ywf28n55d6q",
+      "convertedAt": "2026-12-02T17:43:33.276Z"
     },
     {
       "id": "prospect-muab66k0-pmb13l",
@@ -48865,5 +48867,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:43:19.877Z"
+  "lastUpdated": "2026-12-02T17:43:34.856Z"
 }
