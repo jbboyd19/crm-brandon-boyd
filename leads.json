@@ -28144,7 +28144,27 @@
       "addedAt": "2026-12-02T17:40:28.374Z",
       "prospectSourceId": "prospect-muab66k0-rbnqkk",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx6ewyycjf8jr1akut",
+      "name": "Dave Smith Dave Smith",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/Dsmith247",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:41:17.172Z",
+      "prospectSourceId": "prospect-muab66k0-yma3p5",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:40:28.374Z"
+  "lastUpdated": "2026-12-02T17:41:17.172Z"
 }
