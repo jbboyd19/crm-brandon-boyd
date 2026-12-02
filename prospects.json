@@ -10787,10 +10787,12 @@
       "name": "David BountyHunter David BountyHunter",
       "social": "https://facebook.com/david.gillespie.7568",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx6f0orzvnghfxa188h",
+      "convertedAt": "2026-12-02T17:44:10.607Z"
     },
     {
       "id": "prospect-muab66k0-w1rhu6",
@@ -48869,5 +48871,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:43:52.161Z"
+  "lastUpdated": "2026-12-02T17:44:11.976Z"
 }
