@@ -28064,7 +28064,27 @@
       "addedAt": "2026-12-01T15:15:33.246Z",
       "prospectSourceId": "prospect-muab66k0-5hzr7z",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx6eug1ciiert1g88mp",
+      "name": "Dave Daantje Dave Daantje",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dave.daantje",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:39:19.344Z",
+      "prospectSourceId": "prospect-muab66k0-0d0je7",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-02T16:40:03.304Z"
+  "lastUpdated": "2026-12-02T17:39:19.345Z"
 }
