@@ -28204,7 +28204,27 @@
       "addedAt": "2026-12-02T17:43:33.276Z",
       "prospectSourceId": "prospect-muab66k0-eh5b0c",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx6f09h2cys3n6i0kit",
+      "name": "David Blotzke David Blotzke",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.blotzke.1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:43:50.774Z",
+      "prospectSourceId": "prospect-muab66k0-pmb13l",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:43:33.276Z"
+  "lastUpdated": "2026-12-02T17:43:50.775Z"
 }
