@@ -28244,7 +28244,27 @@
       "addedAt": "2026-12-02T17:44:10.607Z",
       "prospectSourceId": "prospect-muab66k0-epay3w",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx6f6jb3bxfsp93b9ja",
+      "name": "David Brown David Brown",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dbrown518",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:48:43.455Z",
+      "prospectSourceId": "prospect-muab66k0-w1rhu6",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:44:10.607Z"
+  "lastUpdated": "2026-12-02T17:48:43.456Z"
 }
