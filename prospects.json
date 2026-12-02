@@ -10739,18 +10739,6 @@
       "convertedAt": "2026-12-02T17:41:17.172Z"
     },
     {
-      "id": "prospect-muab66k0-8bzd6i",
-      "firstName": "Dave Thomas",
-      "lastName": "Dave Thomas",
-      "name": "Dave Thomas Dave Thomas",
-      "social": "https://facebook.com/davidthomasoriginal",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-x36fql",
       "firstName": "David Adamson",
       "lastName": "David Adamson",
@@ -48875,5 +48863,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:41:18.540Z"
+  "lastUpdated": "2026-12-02T17:43:02.955Z"
 }
