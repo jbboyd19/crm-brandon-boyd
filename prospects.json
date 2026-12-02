@@ -10843,10 +10843,12 @@
       "name": "David Buitrago David Buitrago",
       "social": "https://facebook.com/david.m.pte.35",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx6fdd0mmhfnspgwmt",
+      "convertedAt": "2026-12-02T17:54:01.895Z"
     },
     {
       "id": "prospect-muab66k0-o5s2uo",
@@ -48877,5 +48879,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:51:01.406Z"
+  "lastUpdated": "2026-12-02T17:54:03.685Z"
 }
