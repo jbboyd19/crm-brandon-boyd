@@ -10689,10 +10689,12 @@
       "name": "Dave Gray Dave Gray",
       "social": "https://facebook.com/dave.gray.3701",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx6euwjaaqsnjwfuq1",
+      "convertedAt": "2026-12-02T17:39:40.726Z"
     },
     {
       "id": "prospect-muab66k0-3ur0ov",
@@ -48891,5 +48893,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:39:21.520Z"
+  "lastUpdated": "2026-12-02T17:39:41.939Z"
 }
