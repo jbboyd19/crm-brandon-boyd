@@ -10773,10 +10773,12 @@
       "name": "David Blotzke David Blotzke",
       "social": "https://facebook.com/david.blotzke.1",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx6f09h2cys3n6i0kit",
+      "convertedAt": "2026-12-02T17:43:50.774Z"
     },
     {
       "id": "prospect-muab66k0-epay3w",
@@ -48867,5 +48869,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:43:34.856Z"
+  "lastUpdated": "2026-12-02T17:43:52.161Z"
 }
