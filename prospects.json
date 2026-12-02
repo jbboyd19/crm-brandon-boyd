@@ -10725,18 +10725,6 @@
       "convertedAt": "2026-12-02T17:40:28.374Z"
     },
     {
-      "id": "prospect-muab66k0-fm8h37",
-      "firstName": "Dave Rennpferd",
-      "lastName": "Dave Rennpferd",
-      "name": "Dave Rennpferd Dave Rennpferd",
-      "social": "https://facebook.com/dave.rennpferd.14",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-yma3p5",
       "firstName": "Dave Smith",
       "lastName": "Dave Smith",
@@ -48885,5 +48873,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:40:43.856Z"
+  "lastUpdated": "2026-12-02T17:41:00.355Z"
 }
