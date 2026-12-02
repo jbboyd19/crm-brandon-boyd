@@ -28324,7 +28324,27 @@
       "addedAt": "2026-12-02T17:54:01.894Z",
       "prospectSourceId": "prospect-muab66k0-f49k2u",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx6fdzd81cyiojt9h87",
+      "name": "David Burrell David Burrell",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/BurrellDavid",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:54:30.860Z",
+      "prospectSourceId": "prospect-muab66k0-o5s2uo",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:54:01.895Z"
+  "lastUpdated": "2026-12-02T17:54:30.861Z"
 }
