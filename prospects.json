@@ -10703,10 +10703,12 @@
       "name": "Dave McPherson Dave McPherson",
       "social": "https://facebook.com/mrdavemcpherson",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx6evf709g86btf2syn",
+      "convertedAt": "2026-12-02T17:40:04.908Z"
     },
     {
       "id": "prospect-muab66k0-rbnqkk",
@@ -48893,5 +48895,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:39:41.939Z"
+  "lastUpdated": "2026-12-02T17:40:06.154Z"
 }
