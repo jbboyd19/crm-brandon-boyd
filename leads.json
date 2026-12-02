@@ -28344,7 +28344,27 @@
       "addedAt": "2026-12-02T17:54:30.860Z",
       "prospectSourceId": "prospect-muab66k0-o5s2uo",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx6fer6oj25fxg3y9j",
+      "name": "David Burt David Burt",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/kiwidnz",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:55:06.912Z",
+      "prospectSourceId": "prospect-muab66k0-uh9ihv",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:54:30.861Z"
+  "lastUpdated": "2026-12-02T17:55:06.913Z"
 }
