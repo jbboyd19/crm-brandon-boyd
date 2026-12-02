@@ -28264,7 +28264,27 @@
       "addedAt": "2026-12-02T17:48:43.455Z",
       "prospectSourceId": "prospect-muab66k0-w1rhu6",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx6f8yv0wn6dtloq2e",
+      "name": "David Brubaker David Brubaker",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.brubaker.948",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:50:36.924Z",
+      "prospectSourceId": "prospect-muab66k0-j32k3k",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:48:43.456Z"
+  "lastUpdated": "2026-12-02T17:50:36.925Z"
 }
