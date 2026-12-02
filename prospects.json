@@ -10829,10 +10829,12 @@
       "name": "David Bruerd David Bruerd",
       "social": "https://facebook.com/hopingpeople1",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx6f9geffkvk4onw598",
+      "convertedAt": "2026-12-02T17:50:59.655Z"
     },
     {
       "id": "prospect-muab66k0-f49k2u",
@@ -48875,5 +48877,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:50:38.897Z"
+  "lastUpdated": "2026-12-02T17:51:01.406Z"
 }
