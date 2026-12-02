@@ -10865,18 +10865,6 @@
       "convertedAt": "2026-12-02T17:54:30.860Z"
     },
     {
-      "id": "prospect-muab66k0-sfopuc",
-      "firstName": "David Burrows",
-      "lastName": "David Burrows",
-      "name": "David Burrows David Burrows",
-      "social": "https://facebook.com/davburrows",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-uh9ihv",
       "firstName": "David Burt",
       "lastName": "David Burt",
@@ -48881,5 +48869,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:54:32.495Z"
+  "lastUpdated": "2026-12-02T17:54:50.858Z"
 }
