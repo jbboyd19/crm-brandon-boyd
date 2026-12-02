@@ -28084,7 +28084,27 @@
       "addedAt": "2026-12-02T17:39:19.344Z",
       "prospectSourceId": "prospect-muab66k0-0d0je7",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx6euwjaaqsnjwfuq1",
+      "name": "Dave Gray Dave Gray",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dave.gray.3701",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:39:40.726Z",
+      "prospectSourceId": "prospect-muab66k0-wmi247",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:39:19.345Z"
+  "lastUpdated": "2026-12-02T17:39:40.727Z"
 }
