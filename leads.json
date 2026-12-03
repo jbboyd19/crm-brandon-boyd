@@ -28404,7 +28404,27 @@
       "addedAt": "2026-12-03T17:18:06.319Z",
       "prospectSourceId": "prospect-muab66k0-sm5eoh",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7tjfkv925fzkyzccn",
+      "name": "David Clark David Clark",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.clark.9889261",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:18:25.951Z",
+      "prospectSourceId": "prospect-muab66k0-o1adlh",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:18:06.320Z"
+  "lastUpdated": "2026-12-03T17:18:25.952Z"
 }
