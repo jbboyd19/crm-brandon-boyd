@@ -28424,7 +28424,27 @@
       "addedAt": "2026-12-03T17:18:25.951Z",
       "prospectSourceId": "prospect-muab66k0-o1adlh",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7tk3jvndvrsohan4o",
+      "name": "David Desclaux David Desclaux",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.desclaux",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:18:57.019Z",
+      "prospectSourceId": "prospect-muab66k0-sduazc",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:18:25.952Z"
+  "lastUpdated": "2026-12-03T17:18:57.020Z"
 }
