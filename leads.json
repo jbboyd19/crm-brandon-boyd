@@ -28364,7 +28364,27 @@
       "addedAt": "2026-12-02T17:55:06.912Z",
       "prospectSourceId": "prospect-muab66k0-uh9ihv",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7thhbq3e1vmghjaok",
+      "name": "David Caccianiga David Caccianiga",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.a.caccianiga",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:16:54.903Z",
+      "prospectSourceId": "prospect-muab66k0-jjisl9",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:03:21.052Z"
+  "lastUpdated": "2026-12-03T17:16:54.903Z"
 }
