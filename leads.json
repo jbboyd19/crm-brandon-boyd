@@ -28584,7 +28584,27 @@
       "addedAt": "2026-12-03T17:21:37.065Z",
       "prospectSourceId": "prospect-muab66k0-4l79hf",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7ukemexwfdvu9mgb",
+      "name": "David J Volpe David J Volpe",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.volpe.35",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:47:10.982Z",
+      "prospectSourceId": "prospect-muab66k0-dibbpj",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:21:37.065Z"
+  "lastUpdated": "2026-12-03T17:47:10.982Z"
 }
