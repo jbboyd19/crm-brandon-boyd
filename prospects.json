@@ -10969,10 +10969,12 @@
       "name": "David Heiple David Heiple",
       "social": "https://facebook.com/david.heiple1",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx7tl9hin7044mw6o8e",
+      "convertedAt": "2026-12-03T17:19:51.366Z"
     },
     {
       "id": "prospect-muab66k0-vsa7ms",
@@ -48871,5 +48873,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-03T17:19:30.521Z"
+  "lastUpdated": "2026-12-03T17:19:52.861Z"
 }
