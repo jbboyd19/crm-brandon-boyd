@@ -11011,10 +11011,12 @@
       "name": "David Isaly David Isaly",
       "social": "https://facebook.com/david.isaly.3",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx7tn1chsx0rrpybqy",
+      "convertedAt": "2026-12-03T17:21:14.129Z"
     },
     {
       "id": "prospect-muab66k0-4l79hf",
@@ -48877,5 +48879,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-03T17:20:58.073Z"
+  "lastUpdated": "2026-12-03T17:21:15.376Z"
 }
