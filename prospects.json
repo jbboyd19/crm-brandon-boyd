@@ -11081,10 +11081,12 @@
       "name": "David Joel Smith David Joel Smith",
       "social": "https://facebook.com/davidjoel.smith.52",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx7up91iwujngykc9hp",
+      "convertedAt": "2026-12-03T17:50:57.030Z"
     },
     {
       "id": "prospect-muab66k0-6skdlh",
@@ -48887,5 +48889,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-03T17:50:28.418Z"
+  "lastUpdated": "2026-12-03T17:50:59.189Z"
 }
