@@ -10885,10 +10885,12 @@
       "name": "David Caccianiga David Caccianiga",
       "social": "https://facebook.com/david.a.caccianiga",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx7thhbq3e1vmghjaok",
+      "convertedAt": "2026-12-03T17:16:54.903Z"
     },
     {
       "id": "prospect-muab66k0-sm5eoh",
@@ -48871,5 +48873,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-02T17:55:08.157Z"
+  "lastUpdated": "2026-12-03T17:16:57.039Z"
 }
