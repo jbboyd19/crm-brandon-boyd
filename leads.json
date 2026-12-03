@@ -28444,7 +28444,27 @@
       "addedAt": "2026-12-03T17:18:57.019Z",
       "prospectSourceId": "prospect-muab66k0-sduazc",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7tkfenm86hztsvfa",
+      "name": "David FortyFour DreamMaker David FortyFour DreamMaker",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.kramohouattara",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:19:12.383Z",
+      "prospectSourceId": "prospect-muab66k0-lk1gdd",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:18:57.020Z"
+  "lastUpdated": "2026-12-03T17:19:12.384Z"
 }
