@@ -11039,10 +11039,12 @@
       "name": "David J Volpe David J Volpe",
       "social": "https://facebook.com/david.volpe.35",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx7ukemexwfdvu9mgb",
+      "convertedAt": "2026-12-03T17:47:10.982Z"
     },
     {
       "id": "prospect-muab66k0-7y6gu7",
@@ -48881,5 +48883,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-03T17:21:38.577Z"
+  "lastUpdated": "2026-12-03T17:47:13.189Z"
 }
