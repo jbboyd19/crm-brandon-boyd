@@ -28484,7 +28484,27 @@
       "addedAt": "2026-12-03T17:19:29.184Z",
       "prospectSourceId": "prospect-muab66k0-xz0he4",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7tl9hin7044mw6o8e",
+      "name": "David Heiple David Heiple",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.heiple1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:19:51.366Z",
+      "prospectSourceId": "prospect-muab66k0-6ihlqg",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:19:29.184Z"
+  "lastUpdated": "2026-12-03T17:19:51.367Z"
 }
