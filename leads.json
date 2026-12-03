@@ -28544,7 +28544,27 @@
       "addedAt": "2026-12-03T17:20:56.748Z",
       "prospectSourceId": "prospect-muab66k0-l5d5pk",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7tn1chsx0rrpybqy",
+      "name": "David Isaly David Isaly",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.isaly.3",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:21:14.129Z",
+      "prospectSourceId": "prospect-muab66k0-po9yzz",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:20:56.749Z"
+  "lastUpdated": "2026-12-03T17:21:14.130Z"
 }
