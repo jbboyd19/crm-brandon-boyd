@@ -28384,7 +28384,27 @@
       "addedAt": "2026-12-03T17:16:54.903Z",
       "prospectSourceId": "prospect-muab66k0-jjisl9",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7tj0fjp0nba7c5jk",
+      "name": "David Campbell David Campbell",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/DCQUE",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:18:06.319Z",
+      "prospectSourceId": "prospect-muab66k0-sm5eoh",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:16:54.903Z"
+  "lastUpdated": "2026-12-03T17:18:06.320Z"
 }
