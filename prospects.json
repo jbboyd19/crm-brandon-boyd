@@ -10927,10 +10927,12 @@
       "name": "David Desclaux David Desclaux",
       "social": "https://facebook.com/david.desclaux",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx7tk3jvndvrsohan4o",
+      "convertedAt": "2026-12-03T17:18:57.019Z"
     },
     {
       "id": "prospect-muab66k0-lk1gdd",
@@ -48865,5 +48867,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-03T17:18:39.981Z"
+  "lastUpdated": "2026-12-03T17:18:58.467Z"
 }
