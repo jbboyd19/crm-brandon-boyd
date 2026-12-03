@@ -10955,10 +10955,12 @@
       "name": "David Hardy David Hardy",
       "social": "https://facebook.com/thedavidhardy",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx7tksdc044ye4t7taxy",
+      "convertedAt": "2026-12-03T17:19:29.184Z"
     },
     {
       "id": "prospect-muab66k0-6ihlqg",
@@ -48869,5 +48871,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-03T17:19:14.482Z"
+  "lastUpdated": "2026-12-03T17:19:30.521Z"
 }
