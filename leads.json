@@ -28644,7 +28644,27 @@
       "addedAt": "2026-12-03T17:50:26.630Z",
       "prospectSourceId": "prospect-muab66k0-3ffwkt",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7up91iwujngykc9hp",
+      "name": "David Joel Smith David Joel Smith",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/davidjoel.smith.52",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:50:57.030Z",
+      "prospectSourceId": "prospect-muab66k0-0l2hi7",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:50:26.630Z"
+  "lastUpdated": "2026-12-03T17:50:57.031Z"
 }
