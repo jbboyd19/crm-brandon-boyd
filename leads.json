@@ -28464,7 +28464,27 @@
       "addedAt": "2026-12-03T17:19:12.383Z",
       "prospectSourceId": "prospect-muab66k0-lk1gdd",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7tksdc044ye4t7taxy",
+      "name": "David Hardy David Hardy",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/thedavidhardy",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:19:29.184Z",
+      "prospectSourceId": "prospect-muab66k0-xz0he4",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:19:12.384Z"
+  "lastUpdated": "2026-12-03T17:19:29.184Z"
 }
