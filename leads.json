@@ -28664,7 +28664,27 @@
       "addedAt": "2026-12-03T17:50:57.030Z",
       "prospectSourceId": "prospect-muab66k0-0l2hi7",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7upmbqhwfl9a4i41",
+      "name": "David Johnson David Johnson",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.johnson.604364",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:51:14.246Z",
+      "prospectSourceId": "prospect-muab66k0-6skdlh",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:50:57.031Z"
+  "lastUpdated": "2026-12-03T17:51:14.246Z"
 }
