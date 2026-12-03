@@ -10983,10 +10983,12 @@
       "name": "David Houskeeper David Houskeeper",
       "social": "https://facebook.com/david.houskeeper",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx7tm9vpoc4195ky3b",
+      "convertedAt": "2026-12-03T17:20:38.534Z"
     },
     {
       "id": "prospect-muab66k0-l5d5pk",
@@ -48873,5 +48875,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-03T17:19:52.861Z"
+  "lastUpdated": "2026-12-03T17:20:40.692Z"
 }
