@@ -10899,10 +10899,12 @@
       "name": "David Campbell David Campbell",
       "social": "https://facebook.com/DCQUE",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx7tj0fjp0nba7c5jk",
+      "convertedAt": "2026-12-03T17:18:06.319Z"
     },
     {
       "id": "prospect-muab66k0-o1adlh",
@@ -48873,5 +48875,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-03T17:16:57.039Z"
+  "lastUpdated": "2026-12-03T17:18:08.397Z"
 }
