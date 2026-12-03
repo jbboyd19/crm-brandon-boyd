@@ -28504,7 +28504,27 @@
       "addedAt": "2026-12-03T17:19:51.366Z",
       "prospectSourceId": "prospect-muab66k0-6ihlqg",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7tm9vpoc4195ky3b",
+      "name": "David Houskeeper David Houskeeper",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.houskeeper",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:20:38.533Z",
+      "prospectSourceId": "prospect-muab66k0-vsa7ms",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:19:51.367Z"
+  "lastUpdated": "2026-12-03T17:20:38.534Z"
 }
