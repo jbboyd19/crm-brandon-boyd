@@ -28604,7 +28604,27 @@
       "addedAt": "2026-12-03T17:47:10.982Z",
       "prospectSourceId": "prospect-muab66k0-dibbpj",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx7umm3wvhongl7vewm",
+      "name": "David Jackson David Jackson",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/daviddafoundation.jackson",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-03",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-03",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T17:48:53.996Z",
+      "prospectSourceId": "prospect-muab66k0-7y6gu7",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:47:10.982Z"
+  "lastUpdated": "2026-12-03T17:48:53.997Z"
 }
