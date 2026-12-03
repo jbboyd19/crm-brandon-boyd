@@ -10921,18 +10921,6 @@
       "convertedAt": "2026-12-03T17:18:25.951Z"
     },
     {
-      "id": "prospect-muab66k0-aydya1",
-      "firstName": "David Daniels",
-      "lastName": "David Daniels",
-      "name": "David Daniels David Daniels",
-      "social": "https://facebook.com/david.daniels.391",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-sduazc",
       "firstName": "David Desclaux",
       "lastName": "David Desclaux",
@@ -48877,5 +48865,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-03T17:18:28.260Z"
+  "lastUpdated": "2026-12-03T17:18:39.981Z"
 }
