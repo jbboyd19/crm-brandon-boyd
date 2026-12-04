@@ -28904,7 +28904,27 @@
       "addedAt": "2026-12-04T16:18:55.817Z",
       "prospectSourceId": "prospect-muab66k0-vr7qxm",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx97aivkzu86mty1sig",
+      "name": "David Pattison David Pattison",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/davidpat776",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T16:31:11.120Z",
+      "prospectSourceId": "prospect-muab66k0-i5ph9l",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-04T16:18:55.817Z"
+  "lastUpdated": "2026-12-04T16:31:11.120Z"
 }
