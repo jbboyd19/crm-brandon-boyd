@@ -11123,10 +11123,12 @@
       "name": "David Love David Love",
       "social": "https://facebook.com/david.love2018",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx96faaktpahjyxv41m",
+      "convertedAt": "2026-12-04T16:06:53.660Z"
     },
     {
       "id": "prospect-muab66k0-wbq804",
@@ -48821,5 +48823,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:05:57.839Z"
+  "lastUpdated": "2026-12-04T16:06:57.723Z"
 }
