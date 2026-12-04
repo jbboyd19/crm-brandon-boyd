@@ -11243,18 +11243,6 @@
       "convertedAt": "2026-12-04T16:17:18.987Z"
     },
     {
-      "id": "prospect-muab66k0-crxybi",
-      "firstName": "David Mulligan",
-      "lastName": "David Mulligan",
-      "name": "David Mulligan David Mulligan",
-      "social": "https://facebook.com/davidzues.mulligan",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-vr7qxm",
       "firstName": "David Nebel",
       "lastName": "David Nebel",
@@ -48815,5 +48803,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:17:20.508Z"
+  "lastUpdated": "2026-12-04T16:18:37.483Z"
 }
