@@ -28964,7 +28964,27 @@
       "addedAt": "2026-12-04T16:31:55.980Z",
       "prospectSourceId": "prospect-muab66k0-7r0uz3",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx97caj1i7m6nla9y2e",
+      "name": "David Rocha David Rocha",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.rocha.1694",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T16:32:33.613Z",
+      "prospectSourceId": "prospect-muab66k0-vcac3j",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-04T16:31:55.980Z"
+  "lastUpdated": "2026-12-04T16:32:33.614Z"
 }
