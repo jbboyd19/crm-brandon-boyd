@@ -28684,7 +28684,27 @@
       "addedAt": "2026-12-03T17:51:14.246Z",
       "prospectSourceId": "prospect-muab66k0-6skdlh",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx96d974nq15hlszt1",
+      "name": "David Lewis David Lewis",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/davidlewisdub",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T16:05:18.929Z",
+      "prospectSourceId": "prospect-muab66k0-r3w2xe",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:51:14.246Z"
+  "lastUpdated": "2026-12-04T16:05:18.930Z"
 }
