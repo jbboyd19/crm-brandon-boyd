@@ -28744,7 +28744,27 @@
       "addedAt": "2026-12-04T16:08:49.493Z",
       "prospectSourceId": "prospect-muab66k0-s2orfs",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx96iduq6bt97lkk9mq",
+      "name": "David Mercado David Mercado",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/playsharecompete",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T16:09:18.242Z",
+      "prospectSourceId": "prospect-muab66k0-n293v7",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-04T16:08:49.494Z"
+  "lastUpdated": "2026-12-04T16:09:18.243Z"
 }
