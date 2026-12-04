@@ -28844,7 +28844,27 @@
       "addedAt": "2026-12-04T16:16:26.188Z",
       "prospectSourceId": "prospect-muab66k0-s76x2n",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx96s6uhda1ndzgxerq",
+      "name": "David Moya Burgos David Moya Burgos",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dmoya007",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T16:16:55.722Z",
+      "prospectSourceId": "prospect-muab66k0-sh6veq",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-04T16:16:26.189Z"
+  "lastUpdated": "2026-12-04T16:16:55.722Z"
 }
