@@ -28824,7 +28824,27 @@
       "addedAt": "2026-12-04T16:16:06.122Z",
       "prospectSourceId": "prospect-muab66k0-fjjc7c",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx96rk24xkml9pfn87e",
+      "name": "David Morgan David Morgan",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/DMorg2C",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T16:16:26.188Z",
+      "prospectSourceId": "prospect-muab66k0-s76x2n",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-04T16:16:06.123Z"
+  "lastUpdated": "2026-12-04T16:16:26.189Z"
 }
