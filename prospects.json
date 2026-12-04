@@ -11221,10 +11221,12 @@
       "name": "David Moya Burgos David Moya Burgos",
       "social": "https://facebook.com/dmoya007",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx96s6uhda1ndzgxerq",
+      "convertedAt": "2026-12-04T16:16:55.722Z"
     },
     {
       "id": "prospect-muab66k0-bem6sw",
@@ -48811,5 +48813,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:16:27.722Z"
+  "lastUpdated": "2026-12-04T16:16:57.889Z"
 }
