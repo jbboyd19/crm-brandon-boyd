@@ -28804,7 +28804,27 @@
       "addedAt": "2026-12-04T16:14:08.774Z",
       "prospectSourceId": "prospect-muab66k0-hmj3rs",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx96r4kqep5fj4l9ie4",
+      "name": "David Mock David Mock",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/itsdavidmock",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T16:16:06.122Z",
+      "prospectSourceId": "prospect-muab66k0-fjjc7c",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-04T16:14:08.774Z"
+  "lastUpdated": "2026-12-04T16:16:06.123Z"
 }
