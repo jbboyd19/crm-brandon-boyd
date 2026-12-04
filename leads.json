@@ -28764,7 +28764,27 @@
       "addedAt": "2026-12-04T16:09:18.242Z",
       "prospectSourceId": "prospect-muab66k0-n293v7",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx96nwhmrxvc6uo511e",
+      "name": "David Miller David Miller",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.miller.715846",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T16:13:35.674Z",
+      "prospectSourceId": "prospect-muab66k0-uebm1d",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-04T16:09:18.243Z"
+  "lastUpdated": "2026-12-04T16:13:35.675Z"
 }
