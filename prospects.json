@@ -11263,10 +11263,12 @@
       "name": "David Pattison David Pattison",
       "social": "https://facebook.com/davidpat776",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx97aivkzu86mty1sig",
+      "convertedAt": "2026-12-04T16:31:11.120Z"
     },
     {
       "id": "prospect-muab66k0-aw6d94",
@@ -48805,5 +48807,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:18:57.892Z"
+  "lastUpdated": "2026-12-04T16:31:13.220Z"
 }
