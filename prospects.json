@@ -11305,10 +11305,12 @@
       "name": "David Rocha David Rocha",
       "social": "https://facebook.com/david.rocha.1694",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx97caj1i7m6nla9y2e",
+      "convertedAt": "2026-12-04T16:32:33.613Z"
     },
     {
       "id": "prospect-muab66k0-t2p2yt",
@@ -48811,5 +48813,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:31:57.399Z"
+  "lastUpdated": "2026-12-04T16:32:35.677Z"
 }
