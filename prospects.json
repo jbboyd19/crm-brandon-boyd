@@ -11137,10 +11137,12 @@
       "name": "David Mendoza David Mendoza",
       "social": "https://facebook.com/david.mendoza.940",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx96hro5izmiaraur5h",
+      "convertedAt": "2026-12-04T16:08:49.493Z"
     },
     {
       "id": "prospect-muab66k0-n293v7",
@@ -48811,5 +48813,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:08:01.722Z"
+  "lastUpdated": "2026-12-04T16:08:51.896Z"
 }
