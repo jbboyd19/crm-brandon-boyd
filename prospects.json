@@ -11277,10 +11277,12 @@
       "name": "David Pham David Pham",
       "social": "https://facebook.com/david.pham.77398",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx97aztnsf02bp2867e",
+      "convertedAt": "2026-12-04T16:31:33.084Z"
     },
     {
       "id": "prospect-muab66k0-7r0uz3",
@@ -48807,5 +48809,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:31:13.220Z"
+  "lastUpdated": "2026-12-04T16:31:34.480Z"
 }
