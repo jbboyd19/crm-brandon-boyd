@@ -11131,18 +11131,6 @@
       "convertedAt": "2026-12-04T16:06:53.660Z"
     },
     {
-      "id": "prospect-muab66k0-wbq804",
-      "firstName": "David Meade",
-      "lastName": "David Meade",
-      "name": "David Meade David Meade",
-      "social": "https://facebook.com/DavidMeadeSr",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-s2orfs",
       "firstName": "David Mendoza",
       "lastName": "David Mendoza",
@@ -48823,5 +48811,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:06:57.723Z"
+  "lastUpdated": "2026-12-04T16:08:01.722Z"
 }
