@@ -11249,10 +11249,12 @@
       "name": "David Nebel David Nebel",
       "social": "https://facebook.com/david.nebel.7",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx96urihr8vb98f0dv",
+      "convertedAt": "2026-12-04T16:18:55.817Z"
     },
     {
       "id": "prospect-muab66k0-i5ph9l",
@@ -48803,5 +48805,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:18:37.483Z"
+  "lastUpdated": "2026-12-04T16:18:57.892Z"
 }
