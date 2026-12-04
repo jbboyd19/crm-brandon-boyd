@@ -28704,7 +28704,27 @@
       "addedAt": "2026-12-04T16:05:18.929Z",
       "prospectSourceId": "prospect-muab66k0-r3w2xe",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx96faaktpahjyxv41m",
+      "name": "David Love David Love",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.love2018",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T16:06:53.660Z",
+      "prospectSourceId": "prospect-muab66k0-m108uz",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-04T16:05:18.930Z"
+  "lastUpdated": "2026-12-04T16:06:53.660Z"
 }
