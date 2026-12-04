@@ -11179,10 +11179,12 @@
       "name": "David Miner David Miner",
       "social": "https://facebook.com/david.miner.5030",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mx96om11j29krvvn89",
+      "convertedAt": "2026-12-04T16:14:08.774Z"
     },
     {
       "id": "prospect-muab66k0-fjjc7c",
@@ -48805,5 +48807,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:13:37.855Z"
+  "lastUpdated": "2026-12-04T16:14:10.468Z"
 }
