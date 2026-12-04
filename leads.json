@@ -28884,7 +28884,27 @@
       "addedAt": "2026-12-04T16:17:18.987Z",
       "prospectSourceId": "prospect-muab66k0-bem6sw",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx96urihr8vb98f0dv",
+      "name": "David Nebel David Nebel",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.nebel.7",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T16:18:55.817Z",
+      "prospectSourceId": "prospect-muab66k0-vr7qxm",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-04T16:17:18.988Z"
+  "lastUpdated": "2026-12-04T16:18:55.817Z"
 }
