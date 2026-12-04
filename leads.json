@@ -28784,7 +28784,27 @@
       "addedAt": "2026-12-04T16:13:35.674Z",
       "prospectSourceId": "prospect-muab66k0-uebm1d",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mx96om11j29krvvn89",
+      "name": "David Miner David Miner",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.miner.5030",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-04",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-04",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T16:14:08.774Z",
+      "prospectSourceId": "prospect-muab66k0-hmj3rs",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-04T16:13:35.675Z"
+  "lastUpdated": "2026-12-04T16:14:08.774Z"
 }
