@@ -11103,18 +11103,6 @@
       "convertedAt": "2026-12-03T17:51:14.246Z"
     },
     {
-      "id": "prospect-muab66k0-dgyvzl",
-      "firstName": "David Lauritzen",
-      "lastName": "David Lauritzen",
-      "name": "David Lauritzen David Lauritzen",
-      "social": "https://facebook.com/david.lauritzen.54",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-r3w2xe",
       "firstName": "David Lewis",
       "lastName": "David Lewis",
@@ -48843,5 +48831,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:04:23.406Z"
+  "lastUpdated": "2026-12-04T16:05:01.839Z"
 }
