@@ -28984,7 +28984,25 @@
       "addedAt": "2026-12-04T16:32:33.613Z",
       "prospectSourceId": "prospect-muab66k0-vcac3j",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mxb6hho61xd0y8y1675",
+      "name": "Antonio Wilson",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Hot",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-05",
+      "nextFollowUp": "2026-12-07",
+      "notes": "",
+      "lastModified": "2026-12-05",
+      "dateAdded": "2026-12-05",
+      "addedAt": "2026-12-06T01:44:08.886Z"
     }
   ],
-  "lastUpdated": "2026-12-04T16:32:33.614Z"
+  "lastUpdated": "2026-12-06T01:44:08.886Z"
 }
