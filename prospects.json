@@ -11389,10 +11389,12 @@
       "name": "David Washington David Washington",
       "social": "https://facebook.com/davidwashingtonrealtor",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxddr2jvkc8sz47kv1h",
+      "convertedAt": "2026-12-07T14:43:05.515Z"
     },
     {
       "id": "prospect-muab66k0-pckgtl",
@@ -48763,5 +48765,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:42:04.730Z"
+  "lastUpdated": "2026-12-07T14:43:08.081Z"
 }
