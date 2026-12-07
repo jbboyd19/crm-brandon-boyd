@@ -11501,10 +11501,12 @@
       "name": "Dawid Jurczyk Dawid Jurczyk",
       "social": "https://facebook.com/dawidjurczyk86",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxde2l746gzqbf1lwav",
+      "convertedAt": "2026-12-07T14:52:02.897Z"
     },
     {
       "id": "prospect-muab66k1-7zruh5",
@@ -48719,5 +48721,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:51:42.845Z"
+  "lastUpdated": "2026-12-07T14:52:04.880Z"
 }
