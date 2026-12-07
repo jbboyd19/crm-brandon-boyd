@@ -11627,10 +11627,12 @@
       "name": "De Rock De Rock",
       "social": "https://facebook.com/mutesa.dero",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxdjll3on6ojj5zaqh",
+      "convertedAt": "2026-12-07T17:26:47.316Z"
     },
     {
       "id": "prospect-muab66k1-8jms3r",
@@ -48725,5 +48727,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T17:23:51.943Z"
+  "lastUpdated": "2026-12-07T17:26:50.142Z"
 }
