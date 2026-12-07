@@ -11467,18 +11467,6 @@
       "convertedAt": "2026-12-07T14:49:23.580Z"
     },
     {
-      "id": "prospect-muab66k0-vzbsqj",
-      "firstName": "Davide Ferrante",
-      "lastName": "Davide Ferrante",
-      "name": "Davide Ferrante Davide Ferrante",
-      "social": "https://facebook.com/davide.ferrante.90",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-gzoekx",
       "firstName": "Davon Tasby",
       "lastName": "Davon Tasby",
@@ -48727,5 +48715,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:49:25.955Z"
+  "lastUpdated": "2026-12-07T14:49:37.144Z"
 }
