@@ -11383,18 +11383,6 @@
       "convertedAt": "2026-12-07T14:40:37.784Z"
     },
     {
-      "id": "prospect-muab66k0-uu84gm",
-      "firstName": "David Tka",
-      "lastName": "David Tka",
-      "name": "David Tka David Tka",
-      "social": "https://facebook.com/david.tka.16",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-1bzje7",
       "firstName": "David Walton",
       "lastName": "David Walton",
@@ -48787,5 +48775,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:41:35.213Z"
+  "lastUpdated": "2026-12-07T14:41:51.295Z"
 }
