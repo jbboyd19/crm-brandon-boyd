@@ -29002,7 +29002,27 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-05",
       "addedAt": "2026-12-06T01:44:08.886Z"
+    },
+    {
+      "id": "mxddjq0ujt0931stiw",
+      "name": "David Rose David Rose",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.rose.816593",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T14:37:22.686Z",
+      "prospectSourceId": "prospect-muab66k0-t2p2yt",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-06T17:04:34.966Z"
+  "lastUpdated": "2026-12-07T14:37:22.687Z"
 }
