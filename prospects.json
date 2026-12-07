@@ -11341,18 +11341,6 @@
       "convertedAt": "2026-12-07T14:37:40.034Z"
     },
     {
-      "id": "prospect-muab66k0-gyd1sp",
-      "firstName": "David Russell",
-      "lastName": "David Russell",
-      "name": "David Russell David Russell",
-      "social": "https://facebook.com/david.russell.14855377",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-tp0t2x",
       "firstName": "David Scott",
       "lastName": "David Scott",
@@ -48817,5 +48805,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:37:41.717Z"
+  "lastUpdated": "2026-12-07T14:37:50.782Z"
 }
