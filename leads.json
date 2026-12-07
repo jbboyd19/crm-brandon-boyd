@@ -29382,7 +29382,27 @@
       "addedAt": "2026-12-07T16:58:55.571Z",
       "prospectSourceId": "prospect-muab66k1-73walp",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxdjh1fgen7iajmcg9j",
+      "name": "Dayanna Xatruch Fuentes Dayanna Xatruch Fuentes",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dayanna.xatruchfuentes",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T17:23:15.196Z",
+      "prospectSourceId": "prospect-muab66k1-tbzjt1",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-07T16:58:55.572Z"
+  "lastUpdated": "2026-12-07T17:23:15.196Z"
 }
