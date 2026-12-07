@@ -11431,10 +11431,12 @@
       "name": "David Yeo David Yeo",
       "social": "https://facebook.com/davidyeo4485",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxddts3wa515v92yxrw",
+      "convertedAt": "2026-12-07T14:45:11.948Z"
     },
     {
       "id": "prospect-muab66k0-t5frvk",
@@ -48733,5 +48735,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:44:38.457Z"
+  "lastUpdated": "2026-12-07T14:45:14.353Z"
 }
