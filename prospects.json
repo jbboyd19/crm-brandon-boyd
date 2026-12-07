@@ -11383,18 +11383,6 @@
       "convertedAt": "2026-12-07T14:40:37.784Z"
     },
     {
-      "id": "prospect-muab66k0-8o03bl",
-      "firstName": "David TheLion Douglas",
-      "lastName": "David TheLion Douglas",
-      "name": "David TheLion Douglas David TheLion Douglas",
-      "social": "https://facebook.com/davidldouglas",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-uu84gm",
       "firstName": "David Tka",
       "lastName": "David Tka",
@@ -48799,5 +48787,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:40:39.887Z"
+  "lastUpdated": "2026-12-07T14:41:35.213Z"
 }
