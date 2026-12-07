@@ -29362,7 +29362,27 @@
       "addedAt": "2026-12-07T16:58:22.671Z",
       "prospectSourceId": "prospect-muab66k1-uyyovb",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxdilr6b91gmomc71ck",
+      "name": "Dayana Valdes Dayana Valdes",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dayana.valdes.3",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T16:58:55.571Z",
+      "prospectSourceId": "prospect-muab66k1-73walp",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-07T16:58:22.672Z"
+  "lastUpdated": "2026-12-07T16:58:55.572Z"
 }
