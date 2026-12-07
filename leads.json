@@ -29222,7 +29222,27 @@
       "addedAt": "2026-12-07T14:49:23.580Z",
       "prospectSourceId": "prospect-muab66k0-b1moha",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mxde04l83nax0wzvjrs",
+      "name": "Davon Tasby Davon Tasby",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/jordan.davon",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T14:50:08.060Z",
+      "prospectSourceId": "prospect-muab66k0-gzoekx",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:49:23.581Z"
+  "lastUpdated": "2026-12-07T14:50:08.060Z"
 }
