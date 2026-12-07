@@ -11347,10 +11347,12 @@
       "name": "David Scott David Scott",
       "social": "https://facebook.com/david.scott.507679",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxddm0ls0uhmo8yjc24",
+      "convertedAt": "2026-12-07T14:39:09.712Z"
     },
     {
       "id": "prospect-muab66k0-o5auys",
@@ -48805,5 +48807,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:37:50.782Z"
+  "lastUpdated": "2026-12-07T14:39:11.982Z"
 }
