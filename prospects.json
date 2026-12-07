@@ -11355,18 +11355,6 @@
       "convertedAt": "2026-12-07T14:39:09.712Z"
     },
     {
-      "id": "prospect-muab66k0-o5auys",
-      "firstName": "David Seitz",
-      "lastName": "David Seitz",
-      "name": "David Seitz David Seitz",
-      "social": "https://facebook.com/davidseitz00",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-ajgfit",
       "firstName": "David Smile",
       "lastName": "David Smile",
@@ -48807,5 +48795,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:39:11.982Z"
+  "lastUpdated": "2026-12-07T14:39:42.913Z"
 }
