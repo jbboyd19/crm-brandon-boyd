@@ -29322,7 +29322,27 @@
       "addedAt": "2026-12-07T16:57:00.437Z",
       "prospectSourceId": "prospect-muab66k1-blvxq4",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxdijze1a4fbyyjutmb",
+      "name": "Dawn McKinney Dawn McKinney",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dawn.eversley.9",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T16:57:32.905Z",
+      "prospectSourceId": "prospect-muab66k1-vhvad3",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-07T16:57:00.438Z"
+  "lastUpdated": "2026-12-07T16:57:32.906Z"
 }
