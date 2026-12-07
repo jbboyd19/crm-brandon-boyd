@@ -11557,10 +11557,12 @@
       "name": "Dayaker Reddy Dayaker Reddy",
       "social": "https://facebook.com/dayaker.reddy",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxdil1sf2ikb4u101ui",
+      "convertedAt": "2026-12-07T16:58:22.671Z"
     },
     {
       "id": "prospect-muab66k1-73walp",
@@ -48715,5 +48717,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T16:57:34.845Z"
+  "lastUpdated": "2026-12-07T16:58:25.047Z"
 }
