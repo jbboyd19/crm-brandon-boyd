@@ -29142,7 +29142,27 @@
       "addedAt": "2026-12-07T14:43:45.461Z",
       "prospectSourceId": "prospect-muab66k0-ykgmqw",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mxddt0oftcwr05nko7b",
+      "name": "David Wright David Wright",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dwrigh3",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T14:44:36.399Z",
+      "prospectSourceId": "prospect-muab66k0-gspgt6",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:43:45.461Z"
+  "lastUpdated": "2026-12-07T14:44:36.400Z"
 }
