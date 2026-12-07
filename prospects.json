@@ -11319,10 +11319,12 @@
       "name": "David Rose David Rose",
       "social": "https://facebook.com/david.rose.816593",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxddjq0ujt0931stiw",
+      "convertedAt": "2026-12-07T14:37:22.687Z"
     },
     {
       "id": "prospect-muab66k0-om0bb3",
@@ -48813,5 +48815,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-04T16:32:35.677Z"
+  "lastUpdated": "2026-12-07T14:37:25.381Z"
 }
