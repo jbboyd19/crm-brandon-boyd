@@ -11641,10 +11641,12 @@
       "name": "Dean Barwick Dean Barwick",
       "social": "https://facebook.com/dean.barwick.1",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxdjlzz8ew93xo6dr4m",
+      "convertedAt": "2026-12-07T17:27:06.596Z"
     },
     {
       "id": "prospect-muab66k1-ms2rbh",
@@ -48727,5 +48729,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T17:26:50.142Z"
+  "lastUpdated": "2026-12-07T17:27:08.448Z"
 }
