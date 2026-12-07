@@ -29022,7 +29022,27 @@
       "addedAt": "2026-12-07T14:37:22.686Z",
       "prospectSourceId": "prospect-muab66k0-t2p2yt",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mxddk3ep59lpkxrptfp",
+      "name": "David Rowell David Rowell",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.rowell.351",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T14:37:40.034Z",
+      "prospectSourceId": "prospect-muab66k0-om0bb3",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:37:22.687Z"
+  "lastUpdated": "2026-12-07T14:37:40.034Z"
 }
