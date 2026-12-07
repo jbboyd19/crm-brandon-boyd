@@ -29402,7 +29402,27 @@
       "addedAt": "2026-12-07T17:23:15.196Z",
       "prospectSourceId": "prospect-muab66k1-tbzjt1",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxdjhdiqusc5ub0eqad",
+      "name": "Dayna Nicole Dayna Nicole",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/MrsDaynaNicole",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T17:23:30.867Z",
+      "prospectSourceId": "prospect-muab66k1-dfejot",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-07T17:23:15.196Z"
+  "lastUpdated": "2026-12-07T17:23:30.867Z"
 }
