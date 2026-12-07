@@ -29082,7 +29082,27 @@
       "addedAt": "2026-12-07T14:40:20.629Z",
       "prospectSourceId": "prospect-muab66k0-ajgfit",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mxddnwk79laifw7i2jc",
+      "name": "David Smith David Smith",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/david.joelsmithii",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T14:40:37.783Z",
+      "prospectSourceId": "prospect-muab66k0-7266o0",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:40:20.629Z"
+  "lastUpdated": "2026-12-07T14:40:37.784Z"
 }
