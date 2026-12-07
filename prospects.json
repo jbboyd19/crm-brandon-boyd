@@ -11473,10 +11473,12 @@
       "name": "Davon Tasby Davon Tasby",
       "social": "https://facebook.com/jordan.davon",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxde04l83nax0wzvjrs",
+      "convertedAt": "2026-12-07T14:50:08.060Z"
     },
     {
       "id": "prospect-muab66k0-k8tlkc",
@@ -48715,5 +48717,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:49:37.144Z"
+  "lastUpdated": "2026-12-07T14:50:10.192Z"
 }
