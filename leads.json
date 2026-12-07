@@ -29202,7 +29202,27 @@
       "addedAt": "2026-12-07T14:45:34.697Z",
       "prospectSourceId": "prospect-muab66k0-t5frvk",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mxddz69ob7wmljjiqdj",
+      "name": "Davide De Martino Davide De Martino",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/davide.demartino",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T14:49:23.580Z",
+      "prospectSourceId": "prospect-muab66k0-b1moha",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:45:34.698Z"
+  "lastUpdated": "2026-12-07T14:49:23.581Z"
 }
