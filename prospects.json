@@ -11397,18 +11397,6 @@
       "convertedAt": "2026-12-07T14:43:05.515Z"
     },
     {
-      "id": "prospect-muab66k0-pckgtl",
-      "firstName": "David Weigert",
-      "lastName": "David Weigert",
-      "name": "David Weigert David Weigert",
-      "social": "https://facebook.com/david.weigert.7",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k0-ykgmqw",
       "firstName": "David Whitmer",
       "lastName": "David Whitmer",
@@ -48765,5 +48753,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:43:08.081Z"
+  "lastUpdated": "2026-12-07T14:43:19.762Z"
 }
