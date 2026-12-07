@@ -29122,7 +29122,27 @@
       "addedAt": "2026-12-07T14:43:05.515Z",
       "prospectSourceId": "prospect-muab66k0-znt3mm",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mxddrxdhp8iwt2a4gd",
+      "name": "David Whitmer David Whitmer",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/loanjedi",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T14:43:45.461Z",
+      "prospectSourceId": "prospect-muab66k0-ykgmqw",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:43:05.516Z"
+  "lastUpdated": "2026-12-07T14:43:45.461Z"
 }
