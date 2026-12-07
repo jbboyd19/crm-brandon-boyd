@@ -29282,7 +29282,27 @@
       "addedAt": "2026-12-07T14:52:02.896Z",
       "prospectSourceId": "prospect-muab66k0-pt6moy",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mxde3ady7tafslp3e4",
+      "name": "Dawid Smolarek Dawid Smolarek",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dawid.smolarek.1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T14:52:35.542Z",
+      "prospectSourceId": "prospect-muab66k1-7zruh5",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:52:02.897Z"
+  "lastUpdated": "2026-12-07T14:52:35.543Z"
 }
