@@ -11375,10 +11375,12 @@
       "name": "David Smith David Smith",
       "social": "https://facebook.com/david.joelsmithii",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxddnwk79laifw7i2jc",
+      "convertedAt": "2026-12-07T14:40:37.784Z"
     },
     {
       "id": "prospect-muab66k0-8o03bl",
@@ -48797,5 +48799,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:40:22.885Z"
+  "lastUpdated": "2026-12-07T14:40:39.887Z"
 }
