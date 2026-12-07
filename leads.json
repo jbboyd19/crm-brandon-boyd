@@ -29062,7 +29062,27 @@
       "addedAt": "2026-12-07T14:39:09.712Z",
       "prospectSourceId": "prospect-muab66k0-tp0t2x",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mxddnjbpr81yrgdyb5s",
+      "name": "David Smile David Smile",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/coachsmile.david",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T14:40:20.629Z",
+      "prospectSourceId": "prospect-muab66k0-ajgfit",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:39:09.713Z"
+  "lastUpdated": "2026-12-07T14:40:20.629Z"
 }
