@@ -11487,10 +11487,12 @@
       "name": "Davonte Sheard Davonte Sheard",
       "social": "https://facebook.com/davonte.sheard",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxde23h5u5fs8ot1puf",
+      "convertedAt": "2026-12-07T14:51:39.929Z"
     },
     {
       "id": "prospect-muab66k0-pt6moy",
@@ -48717,5 +48719,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:50:10.192Z"
+  "lastUpdated": "2026-12-07T14:51:42.845Z"
 }
