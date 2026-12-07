@@ -29462,7 +29462,27 @@
       "addedAt": "2026-12-07T17:26:47.316Z",
       "prospectSourceId": "prospect-muab66k1-4eog8h",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxdjlzz8ew93xo6dr4m",
+      "name": "Dean Barwick Dean Barwick",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dean.barwick.1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T17:27:06.596Z",
+      "prospectSourceId": "prospect-muab66k1-8jms3r",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-07T17:26:47.317Z"
+  "lastUpdated": "2026-12-07T17:27:06.597Z"
 }
