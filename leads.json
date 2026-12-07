@@ -29262,7 +29262,27 @@
       "addedAt": "2026-12-07T14:51:39.929Z",
       "prospectSourceId": "prospect-muab66k0-k8tlkc",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mxde2l746gzqbf1lwav",
+      "name": "Dawid Jurczyk Dawid Jurczyk",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dawidjurczyk86",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T14:52:02.896Z",
+      "prospectSourceId": "prospect-muab66k0-pt6moy",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:51:39.930Z"
+  "lastUpdated": "2026-12-07T14:52:02.897Z"
 }
