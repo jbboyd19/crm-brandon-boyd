@@ -11445,10 +11445,12 @@
       "name": "David Yokelson David Yokelson",
       "social": "https://facebook.com/dave.yokelson",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.160Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxddu9nt7eiv6pfuu3d",
+      "convertedAt": "2026-12-07T14:45:34.697Z"
     },
     {
       "id": "prospect-muab66k0-h2ifie",
@@ -48735,5 +48737,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-07T14:45:14.353Z"
+  "lastUpdated": "2026-12-07T14:45:37.192Z"
 }
