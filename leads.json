@@ -29162,7 +29162,27 @@
       "addedAt": "2026-12-07T14:44:36.399Z",
       "prospectSourceId": "prospect-muab66k0-gspgt6",
       "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
+    },
+    {
+      "id": "mxddts3wa515v92yxrw",
+      "name": "David Yeo David Yeo",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/davidyeo4485",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-07T14:45:11.948Z",
+      "prospectSourceId": "prospect-muab66k0-8ktchy",
+      "prospectUploadedAt": "2026-09-20T21:08:26.160Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:44:36.400Z"
+  "lastUpdated": "2026-12-07T14:45:11.948Z"
 }
