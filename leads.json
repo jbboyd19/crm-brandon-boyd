@@ -29762,7 +29762,27 @@
       "addedAt": "2026-12-08T14:32:33.017Z",
       "prospectSourceId": "prospect-muab66k1-gmhjth",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxeztfyugp0o6mk9p4j",
+      "name": "Delamar Taua Delamar Taua",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/delamar.taua",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T17:48:33.943Z",
+      "prospectSourceId": "prospect-muab66k1-7m7b3h",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T17:48:03.191Z"
+  "lastUpdated": "2026-12-08T17:48:33.943Z"
 }
