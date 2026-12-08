@@ -29742,7 +29742,27 @@
       "addedAt": "2026-12-08T14:31:32.535Z",
       "prospectSourceId": "prospect-muab66k1-4vpxjg",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxesswm2q7air03vtig",
+      "name": "DeGeneral Chin DeGeneral Chin",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/mamboland",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T14:32:11.546Z",
+      "prospectSourceId": "prospect-muab66k1-qp4ksz",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:31:32.535Z"
+  "lastUpdated": "2026-12-08T14:32:11.546Z"
 }
