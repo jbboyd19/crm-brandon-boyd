@@ -29822,7 +29822,27 @@
       "addedAt": "2026-12-08T17:49:38.074Z",
       "prospectSourceId": "prospect-muab66k1-21srk1",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxezwqrnnqccnv9hbf8",
+      "name": "DeMarcus Smith DeMarcus Smith",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/demarcus.smith.940",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T17:51:07.907Z",
+      "prospectSourceId": "prospect-muab66k1-5xs9tn",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T17:49:38.074Z"
+  "lastUpdated": "2026-12-08T17:51:07.907Z"
 }
