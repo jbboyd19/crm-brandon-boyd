@@ -11851,10 +11851,12 @@
       "name": "Dejhia Howell Dejhia Howell",
       "social": "https://facebook.com/EtherealSoul20",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxestd6hrb8i48x846j",
+      "convertedAt": "2026-12-08T14:32:33.017Z"
     },
     {
       "id": "prospect-muab66k1-7m7b3h",
@@ -48697,5 +48699,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-08T14:32:14.019Z"
+  "lastUpdated": "2026-12-08T14:32:34.884Z"
 }
