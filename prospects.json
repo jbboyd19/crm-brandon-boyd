@@ -11907,10 +11907,12 @@
       "name": "DeMarcus Smith DeMarcus Smith",
       "social": "https://facebook.com/demarcus.smith.940",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxezwqrnnqccnv9hbf8",
+      "convertedAt": "2026-12-08T17:51:07.907Z"
     },
     {
       "id": "prospect-muab66k1-ndxpdb",
@@ -48705,5 +48707,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-08T17:49:40.509Z"
+  "lastUpdated": "2026-12-08T17:51:10.269Z"
 }
