@@ -29862,7 +29862,27 @@
       "addedAt": "2026-12-08T17:51:28.545Z",
       "prospectSourceId": "prospect-muab66k1-ndxpdb",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxf0ai0vacc7323rb2",
+      "name": "Denis Rauda Hernandez Remax Denis Rauda Hernandez Remax",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/denisraudahernandezremax",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T18:01:49.759Z",
+      "prospectSourceId": "prospect-muab66k1-5our8b",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T18:01:41.090Z"
+  "lastUpdated": "2026-12-08T18:01:49.760Z"
 }
