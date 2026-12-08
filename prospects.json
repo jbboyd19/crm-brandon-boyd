@@ -11809,10 +11809,12 @@
       "name": "Deborah Bannister Deborah Bannister",
       "social": "https://facebook.com/bannistersealy",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxesqmsd2mk0sasbchf",
+      "convertedAt": "2026-12-08T14:30:25.501Z"
     },
     {
       "id": "prospect-muab66k1-0kqmk0",
@@ -48715,5 +48717,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-08T14:27:57.302Z"
+  "lastUpdated": "2026-12-08T14:30:28.758Z"
 }
