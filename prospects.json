@@ -11879,10 +11879,12 @@
       "name": "Delawrence Williams Delawrence Williams",
       "social": "https://facebook.com/delawrence.williams",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxezu2g3f95d7q8qnns",
+      "convertedAt": "2026-12-08T17:49:03.075Z"
     },
     {
       "id": "prospect-muab66k1-21srk1",
@@ -48701,5 +48703,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-08T17:48:35.745Z"
+  "lastUpdated": "2026-12-08T17:49:04.780Z"
 }
