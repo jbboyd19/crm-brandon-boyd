@@ -29722,7 +29722,27 @@
       "addedAt": "2026-12-08T14:30:25.501Z",
       "prospectSourceId": "prospect-muab66k1-vplkb2",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxess2if73a7ef14upt",
+      "name": "Ded Ali Ded Ali",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dee.ali.988",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T14:31:32.535Z",
+      "prospectSourceId": "prospect-muab66k1-4vpxjg",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:30:25.501Z"
+  "lastUpdated": "2026-12-08T14:31:32.535Z"
 }
