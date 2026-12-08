@@ -29642,7 +29642,27 @@
       "addedAt": "2026-12-08T14:25:41.753Z",
       "prospectSourceId": "prospect-muab66k1-3ierhg",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxeslwbfdl4zijz2ri6",
+      "name": "Dean Youssef Dean Youssef",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/DSLY.1801",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T14:26:44.571Z",
+      "prospectSourceId": "prospect-muab66k1-fwext3",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:25:41.753Z"
+  "lastUpdated": "2026-12-08T14:26:44.571Z"
 }
