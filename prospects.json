@@ -11795,10 +11795,12 @@
       "name": "Debbie Lilley Debbie Lilley",
       "social": "https://facebook.com/deborah.byfield",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxesnebty8njf6hfj0r",
+      "convertedAt": "2026-12-08T14:27:54.569Z"
     },
     {
       "id": "prospect-muab66k1-vplkb2",
@@ -48713,5 +48715,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-08T14:27:10.915Z"
+  "lastUpdated": "2026-12-08T14:27:57.302Z"
 }
