@@ -29482,7 +29482,27 @@
       "addedAt": "2026-12-07T17:27:06.596Z",
       "prospectSourceId": "prospect-muab66k1-8jms3r",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxeshgsr3uu9o0sy9n4",
+      "name": "Dean Benton Dean Benton",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dean.benton.98",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T14:23:17.835Z",
+      "prospectSourceId": "prospect-muab66k1-ms2rbh",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-07T17:27:06.597Z"
+  "lastUpdated": "2026-12-08T14:23:17.836Z"
 }
