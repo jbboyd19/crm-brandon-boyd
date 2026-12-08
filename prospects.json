@@ -11761,18 +11761,6 @@
       "convertedAt": "2026-12-08T14:25:41.753Z"
     },
     {
-      "id": "prospect-muab66k1-vldwtc",
-      "firstName": "Dean Phillips",
-      "lastName": "Dean Phillips",
-      "name": "Dean Phillips Dean Phillips",
-      "social": "https://facebook.com/dean.phillips.33449",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k1-8p1orc",
       "firstName": "Dean Pierr",
       "lastName": "Dean Pierr",
@@ -48733,5 +48721,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-08T14:25:43.463Z"
+  "lastUpdated": "2026-12-08T14:26:03.015Z"
 }
