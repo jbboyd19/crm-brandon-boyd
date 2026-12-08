@@ -29762,7 +29762,27 @@
       "addedAt": "2026-12-08T14:32:11.546Z",
       "prospectSourceId": "prospect-muab66k1-qp4ksz",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxestd6hrb8i48x846j",
+      "name": "Dejhia Howell Dejhia Howell",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/EtherealSoul20",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T14:32:33.017Z",
+      "prospectSourceId": "prospect-muab66k1-gmhjth",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:32:11.546Z"
+  "lastUpdated": "2026-12-08T14:32:33.018Z"
 }
