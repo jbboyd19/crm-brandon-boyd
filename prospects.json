@@ -11683,10 +11683,12 @@
       "name": "Dean Brootcoorens Dean Brootcoorens",
       "social": "https://facebook.com/dean.brootcoorens",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxesib31hqwbn2y017m",
+      "convertedAt": "2026-12-08T14:23:57.086Z"
     },
     {
       "id": "prospect-muab66k1-0nc9re",
@@ -48733,5 +48735,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-08T14:23:41.485Z"
+  "lastUpdated": "2026-12-08T14:23:58.977Z"
 }
