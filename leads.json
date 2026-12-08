@@ -29702,7 +29702,27 @@
       "addedAt": "2026-12-08T14:27:54.569Z",
       "prospectSourceId": "prospect-muab66k1-rckxd2",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxesqmsd2mk0sasbchf",
+      "name": "Deborah Bannister Deborah Bannister",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/bannistersealy",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T14:30:25.501Z",
+      "prospectSourceId": "prospect-muab66k1-vplkb2",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:27:54.570Z"
+  "lastUpdated": "2026-12-08T14:30:25.501Z"
 }
