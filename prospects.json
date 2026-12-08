@@ -11781,10 +11781,12 @@
       "name": "Deano Jolliffe Deano Jolliffe",
       "social": "https://facebook.com/TheKidneyboy",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxesmf6iysf99ue6wjj",
+      "convertedAt": "2026-12-08T14:27:09.019Z"
     },
     {
       "id": "prospect-muab66k1-rckxd2",
@@ -48711,5 +48713,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-08T14:26:47.158Z"
+  "lastUpdated": "2026-12-08T14:27:10.915Z"
 }
