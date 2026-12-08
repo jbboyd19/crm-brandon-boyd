@@ -29522,7 +29522,27 @@
       "addedAt": "2026-12-08T14:23:39.553Z",
       "prospectSourceId": "prospect-muab66k1-sor09i",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxesib31hqwbn2y017m",
+      "name": "Dean Brootcoorens Dean Brootcoorens",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dean.brootcoorens",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T14:23:57.085Z",
+      "prospectSourceId": "prospect-muab66k1-23ao2k",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:23:39.553Z"
+  "lastUpdated": "2026-12-08T14:23:57.086Z"
 }
