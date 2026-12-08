@@ -29684,26 +29684,6 @@
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     },
     {
-      "id": "mxesnebty8njf6hfj0r",
-      "name": "Debbie Lilley Debbie Lilley",
-      "email": "",
-      "phone": "",
-      "social": "https://facebook.com/deborah.byfield",
-      "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
-      "temperature": "Cold",
-      "lastAction": "Initial Contact",
-      "lastContact": "2026-12-08",
-      "nextFollowUp": null,
-      "notes": "",
-      "lastModified": "2026-12-08",
-      "dateAdded": "2026-12-08",
-      "addedAt": "2026-12-08T14:27:54.569Z",
-      "prospectSourceId": "prospect-muab66k1-rckxd2",
-      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
-    },
-    {
       "id": "mxesqmsd2mk0sasbchf",
       "name": "Deborah Bannister Deborah Bannister",
       "email": "",
@@ -29784,5 +29764,5 @@
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:32:33.018Z"
+  "lastUpdated": "2026-12-08T17:48:03.191Z"
 }
