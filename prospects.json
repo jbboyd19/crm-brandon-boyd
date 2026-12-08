@@ -11753,10 +11753,12 @@
       "name": "Dean Omar Dean Omar",
       "social": "https://facebook.com/deano134",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxeskjuhnu504670gck",
+      "convertedAt": "2026-12-08T14:25:41.753Z"
     },
     {
       "id": "prospect-muab66k1-vldwtc",
@@ -48731,5 +48733,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-08T14:25:24.494Z"
+  "lastUpdated": "2026-12-08T14:25:43.463Z"
 }
