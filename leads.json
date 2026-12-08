@@ -29562,7 +29562,27 @@
       "addedAt": "2026-12-08T14:24:17.902Z",
       "prospectSourceId": "prospect-muab66k1-0nc9re",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxesjblv476z8k4zqwa",
+      "name": "Dean Gunter Dean Gunter",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dean.gunter.547",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T14:24:44.420Z",
+      "prospectSourceId": "prospect-muab66k1-pyzyzc",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:24:17.903Z"
+  "lastUpdated": "2026-12-08T14:24:44.420Z"
 }
