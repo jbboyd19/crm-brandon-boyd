@@ -11817,18 +11817,6 @@
       "convertedAt": "2026-12-08T14:30:25.501Z"
     },
     {
-      "id": "prospect-muab66k1-0kqmk0",
-      "firstName": "Declan Maltman",
-      "lastName": "Declan Maltman",
-      "name": "Declan Maltman Declan Maltman",
-      "social": "https://facebook.com/declan.maltman.58",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k1-4vpxjg",
       "firstName": "Ded Ali",
       "lastName": "Ded Ali",
@@ -48717,5 +48705,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-08T14:30:28.758Z"
+  "lastUpdated": "2026-12-08T14:31:16.331Z"
 }
