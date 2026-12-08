@@ -11711,10 +11711,12 @@
       "name": "Dean Gunter Dean Gunter",
       "social": "https://facebook.com/dean.gunter.547",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxesjblv476z8k4zqwa",
+      "convertedAt": "2026-12-08T14:24:44.420Z"
     },
     {
       "id": "prospect-muab66k1-9fxwal",
@@ -48725,5 +48727,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-08T14:24:28.134Z"
+  "lastUpdated": "2026-12-08T14:24:46.222Z"
 }
