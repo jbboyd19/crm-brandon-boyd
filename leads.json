@@ -29662,7 +29662,27 @@
       "addedAt": "2026-12-08T14:26:44.571Z",
       "prospectSourceId": "prospect-muab66k1-fwext3",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxesmf6iysf99ue6wjj",
+      "name": "Deano Jolliffe Deano Jolliffe",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/TheKidneyboy",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T14:27:09.018Z",
+      "prospectSourceId": "prospect-muab66k1-dagqw4",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:26:44.571Z"
+  "lastUpdated": "2026-12-08T14:27:09.019Z"
 }
