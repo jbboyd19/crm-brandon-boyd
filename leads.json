@@ -29502,7 +29502,27 @@
       "addedAt": "2026-12-08T14:23:17.835Z",
       "prospectSourceId": "prospect-muab66k1-ms2rbh",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxeshxk19gxzqj2i1ag",
+      "name": "Dean Bithell Dean Bithell",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/BithellsAutoDetailingShop",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T14:23:39.553Z",
+      "prospectSourceId": "prospect-muab66k1-sor09i",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:23:17.836Z"
+  "lastUpdated": "2026-12-08T14:23:39.553Z"
 }
