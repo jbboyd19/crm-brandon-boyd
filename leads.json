@@ -29582,7 +29582,27 @@
       "addedAt": "2026-12-08T14:24:44.420Z",
       "prospectSourceId": "prospect-muab66k1-pyzyzc",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxesjrb5mwmp7prctfa",
+      "name": "Dean LaVecchia Dean LaVecchia",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dean.lavecchia",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-08",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-08",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T14:25:04.769Z",
+      "prospectSourceId": "prospect-muab66k1-9fxwal",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:24:44.420Z"
+  "lastUpdated": "2026-12-08T14:25:04.770Z"
 }
