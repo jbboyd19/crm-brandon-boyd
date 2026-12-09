@@ -30102,7 +30102,27 @@
       "addedAt": "2026-12-09T19:12:42.364Z",
       "prospectSourceId": "prospect-muab66k1-3la53f",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgi9xu6yi89d3mg4wo",
+      "name": "Deon Harper Deon Harper",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/deon.harper",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:13:02.862Z",
+      "prospectSourceId": "prospect-muab66k1-lsupao",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:12:42.365Z"
+  "lastUpdated": "2026-12-09T19:13:02.863Z"
 }
