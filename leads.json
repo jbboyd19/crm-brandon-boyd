@@ -30242,7 +30242,27 @@
       "addedAt": "2026-12-09T19:15:24.224Z",
       "prospectSourceId": "prospect-muab66k1-xbrywj",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgidxrmle76fo8yp7",
+      "name": "Derrick Alexander Derrick Alexander",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/mrderrickalexander",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:16:09.395Z",
+      "prospectSourceId": "prospect-muab66k1-iopacq",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:15:24.224Z"
+  "lastUpdated": "2026-12-09T19:16:09.395Z"
 }
