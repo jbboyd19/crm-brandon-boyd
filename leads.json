@@ -30162,7 +30162,27 @@
       "addedAt": "2026-12-09T19:13:53.262Z",
       "prospectSourceId": "prospect-muab66k1-4vk6om",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgibimhiwsx9dx9mgg",
+      "name": "Derek Trionaid Derek Trionaid",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/teampull",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:14:16.458Z",
+      "prospectSourceId": "prospect-muab66k1-j7t628",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:13:53.263Z"
+  "lastUpdated": "2026-12-09T19:14:16.458Z"
 }
