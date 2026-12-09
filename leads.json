@@ -30062,7 +30062,27 @@
       "addedAt": "2026-12-09T19:11:51.362Z",
       "prospectSourceId": "prospect-muab66k1-yfvr1v",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgi92uw4jyunmq3y6f",
+      "name": "Denzel Boyer Denzel Boyer",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/sean.d.boyer",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:12:22.712Z",
+      "prospectSourceId": "prospect-muab66k1-g2ns1y",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:11:51.363Z"
+  "lastUpdated": "2026-12-09T19:12:22.713Z"
 }
