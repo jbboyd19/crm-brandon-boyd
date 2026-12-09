@@ -30002,7 +30002,27 @@
       "addedAt": "2026-12-09T19:10:58.813Z",
       "prospectSourceId": "prospect-muab66k1-9nxo2c",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgi7mkzqkkzz9ya9j",
+      "name": "Dennis van den Noort Dennis van den Noort",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dennis.vandennoort.3",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:11:14.963Z",
+      "prospectSourceId": "prospect-muab66k1-svykyp",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:10:58.814Z"
+  "lastUpdated": "2026-12-09T19:11:14.964Z"
 }
