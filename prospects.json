@@ -12223,18 +12223,6 @@
       "convertedAt": "2026-12-09T19:16:30.162Z"
     },
     {
-      "id": "prospect-muab66k1-iu9xhx",
-      "firstName": "Derrick Jones",
-      "lastName": "Derrick Jones",
-      "name": "Derrick Jones Derrick Jones",
-      "social": "https://facebook.com/DAJAJ32",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k1-s8rel7",
       "firstName": "Derrick Jordan",
       "lastName": "Derrick Jordan",
@@ -48727,5 +48715,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-09T19:16:31.880Z"
+  "lastUpdated": "2026-12-09T19:16:53.175Z"
 }
