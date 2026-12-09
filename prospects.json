@@ -12047,10 +12047,12 @@
       "name": "Dennis Ward Dennis Ward",
       "social": "https://facebook.com/dennisward945",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxgi80z1lbwh7pw0578",
+      "convertedAt": "2026-12-09T19:11:33.614Z"
     },
     {
       "id": "prospect-muab66k1-yfvr1v",
@@ -48725,5 +48727,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-09T19:11:16.823Z"
+  "lastUpdated": "2026-12-09T19:11:35.339Z"
 }
