@@ -12019,10 +12019,12 @@
       "name": "Dennis Stokes Dennis Stokes",
       "social": "https://facebook.com/dennis.stokes.225157",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxgi7a4dnehk6t7ad2o",
+      "convertedAt": "2026-12-09T19:10:58.814Z"
     },
     {
       "id": "prospect-muab66k1-svykyp",
@@ -48721,5 +48723,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-09T19:09:25.634Z"
+  "lastUpdated": "2026-12-09T19:11:01.240Z"
 }
