@@ -30042,7 +30042,27 @@
       "addedAt": "2026-12-09T19:11:33.613Z",
       "prospectSourceId": "prospect-muab66k1-56pvhd",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgi8eo2guzzr3j7ohp",
+      "name": "Denny Baratta Denny Baratta",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/denny.baratta",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:11:51.362Z",
+      "prospectSourceId": "prospect-muab66k1-yfvr1v",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:11:33.614Z"
+  "lastUpdated": "2026-12-09T19:11:51.363Z"
 }
