@@ -29962,7 +29962,27 @@
       "addedAt": "2026-12-09T19:09:06.709Z",
       "prospectSourceId": "prospect-muab66k1-z2c4wy",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgi58sl10dyq4k466ra",
+      "name": "Dennis Perry Dennis Perry",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dennis.perry.54",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:09:23.781Z",
+      "prospectSourceId": "prospect-muab66k1-3v1tx4",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:09:06.710Z"
+  "lastUpdated": "2026-12-09T19:09:23.781Z"
 }
