@@ -12103,10 +12103,12 @@
       "name": "Deon Harper Deon Harper",
       "social": "https://facebook.com/deon.harper",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxgi9xu6yi89d3mg4wo",
+      "convertedAt": "2026-12-09T19:13:02.862Z"
     },
     {
       "id": "prospect-muab66k1-4fvfvx",
@@ -48721,5 +48723,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-09T19:12:44.357Z"
+  "lastUpdated": "2026-12-09T19:13:04.665Z"
 }
