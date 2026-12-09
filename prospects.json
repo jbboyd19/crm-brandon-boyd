@@ -12005,10 +12005,12 @@
       "name": "Dennis Perry Dennis Perry",
       "social": "https://facebook.com/dennis.perry.54",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxgi58sl10dyq4k466ra",
+      "convertedAt": "2026-12-09T19:09:23.781Z"
     },
     {
       "id": "prospect-muab66k1-9nxo2c",
@@ -48719,5 +48721,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-09T19:09:08.597Z"
+  "lastUpdated": "2026-12-09T19:09:25.634Z"
 }
