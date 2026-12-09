@@ -30082,7 +30082,27 @@
       "addedAt": "2026-12-09T19:12:22.712Z",
       "prospectSourceId": "prospect-muab66k1-g2ns1y",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgi9i0szf6ce3b1bx",
+      "name": "Denzel Freelove Denzel Freelove",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/denzelfreeman17",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:12:42.364Z",
+      "prospectSourceId": "prospect-muab66k1-3la53f",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:12:22.713Z"
+  "lastUpdated": "2026-12-09T19:12:42.365Z"
 }
