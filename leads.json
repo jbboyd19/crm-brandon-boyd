@@ -29982,7 +29982,27 @@
       "addedAt": "2026-12-09T19:09:23.781Z",
       "prospectSourceId": "prospect-muab66k1-3v1tx4",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgi7a4dnehk6t7ad2o",
+      "name": "Dennis Stokes Dennis Stokes",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dennis.stokes.225157",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:10:58.813Z",
+      "prospectSourceId": "prospect-muab66k1-9nxo2c",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:09:23.781Z"
+  "lastUpdated": "2026-12-09T19:10:58.814Z"
 }
