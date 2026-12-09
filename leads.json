@@ -30182,7 +30182,27 @@
       "addedAt": "2026-12-09T19:14:16.458Z",
       "prospectSourceId": "prospect-muab66k1-j7t628",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgibxxjmuyd3ei4qhp",
+      "name": "Derek Zeledon Derek Zeledon",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/derek.zeledon.96",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:14:36.296Z",
+      "prospectSourceId": "prospect-muab66k1-njqjxt",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:14:16.458Z"
+  "lastUpdated": "2026-12-09T19:14:36.296Z"
 }
