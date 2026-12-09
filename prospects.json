@@ -12117,10 +12117,12 @@
       "name": "Derek JP Derek JP",
       "social": "https://facebook.com/Silversky1771",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxgiamqyvitwvbcqir",
+      "convertedAt": "2026-12-09T19:13:35.146Z"
     },
     {
       "id": "prospect-muab66k1-4vk6om",
@@ -48711,5 +48713,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-09T19:13:17.527Z"
+  "lastUpdated": "2026-12-09T19:13:36.907Z"
 }
