@@ -12033,10 +12033,12 @@
       "name": "Dennis van den Noort Dennis van den Noort",
       "social": "https://facebook.com/dennis.vandennoort.3",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxgi7mkzqkkzz9ya9j",
+      "convertedAt": "2026-12-09T19:11:14.963Z"
     },
     {
       "id": "prospect-muab66k1-56pvhd",
@@ -48723,5 +48725,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-09T19:11:01.240Z"
+  "lastUpdated": "2026-12-09T19:11:16.823Z"
 }
