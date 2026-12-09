@@ -12201,10 +12201,12 @@
       "name": "Derrick Alexander Derrick Alexander",
       "social": "https://facebook.com/mrderrickalexander",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxgidxrmle76fo8yp7",
+      "convertedAt": "2026-12-09T19:16:09.395Z"
     },
     {
       "id": "prospect-muab66k1-t7hwlb",
@@ -48723,5 +48725,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-09T19:15:25.970Z"
+  "lastUpdated": "2026-12-09T19:16:11.617Z"
 }
