@@ -30122,7 +30122,27 @@
       "addedAt": "2026-12-09T19:13:02.862Z",
       "prospectSourceId": "prospect-muab66k1-lsupao",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgiamqyvitwvbcqir",
+      "name": "Derek JP Derek JP",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/Silversky1771",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:13:35.146Z",
+      "prospectSourceId": "prospect-muab66k1-8evllp",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:13:02.863Z"
+  "lastUpdated": "2026-12-09T19:13:35.147Z"
 }
