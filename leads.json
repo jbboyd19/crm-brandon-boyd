@@ -30282,7 +30282,27 @@
       "addedAt": "2026-12-09T19:16:30.162Z",
       "prospectSourceId": "prospect-muab66k1-t7hwlb",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxgif8aku7x61lylutl",
+      "name": "Derrick Jordan Derrick Jordan",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/rick.junior.7359",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-09",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T19:17:09.693Z",
+      "prospectSourceId": "prospect-muab66k1-s8rel7",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:16:30.162Z"
+  "lastUpdated": "2026-12-09T19:17:09.693Z"
 }
