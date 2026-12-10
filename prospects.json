@@ -12411,10 +12411,12 @@
       "name": "Diamond Khan Diamond Khan",
       "social": "https://facebook.com/diamond.khan1",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhmqz3n5pe7exijzu",
+      "convertedAt": "2026-12-10T14:06:02.292Z"
     },
     {
       "id": "prospect-muab66k1-r4dybv",
@@ -48741,5 +48743,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T14:05:32.601Z"
+  "lastUpdated": "2026-12-10T14:06:04.170Z"
 }
