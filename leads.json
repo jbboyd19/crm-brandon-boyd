@@ -30482,7 +30482,27 @@
       "addedAt": "2026-12-10T14:03:55.958Z",
       "prospectSourceId": "prospect-muab66k1-xye0x0",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmpb768ptsbmpmubd",
+      "name": "Devin Smith Devin Smith",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/devin.smith.90226",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T14:04:44.658Z",
+      "prospectSourceId": "prospect-muab66k1-sgxjqa",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:03:55.959Z"
+  "lastUpdated": "2026-12-10T14:04:44.658Z"
 }
