@@ -12257,10 +12257,12 @@
       "name": "Derrick Rwamugabo Derrick Rwamugabo",
       "social": "https://facebook.com/derrick.jerkdropkid",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhmhv6kcdgrdu3x86d",
+      "convertedAt": "2026-12-10T13:58:57.309Z"
     },
     {
       "id": "prospect-muab66k1-rphx8t",
@@ -48719,5 +48721,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T13:57:21.094Z"
+  "lastUpdated": "2026-12-10T13:58:59.642Z"
 }
