@@ -30342,7 +30342,27 @@
       "addedAt": "2026-12-10T13:58:57.309Z",
       "prospectSourceId": "prospect-muab66k1-x660ji",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmlm8io1q1itqns9",
+      "name": "Derrick Severan Derrick Severan",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/derrick.severan",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T14:01:52.338Z",
+      "prospectSourceId": "prospect-muab66k1-rphx8t",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T13:58:57.309Z"
+  "lastUpdated": "2026-12-10T14:01:52.338Z"
 }
