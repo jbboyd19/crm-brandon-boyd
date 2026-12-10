@@ -30622,7 +30622,27 @@
       "addedAt": "2026-12-10T14:07:38.289Z",
       "prospectSourceId": "prospect-muab66k1-xqqm8m",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhun2xhxkdpt2bs45g",
+      "name": "Diego Garcia Diego Garcia",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/diego.garcia.625694",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T17:46:57.557Z",
+      "prospectSourceId": "prospect-muab66k1-iuc5eo",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:07:38.289Z"
+  "lastUpdated": "2026-12-10T17:46:57.558Z"
 }
