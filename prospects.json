@@ -12285,10 +12285,12 @@
       "name": "Derrick Takara Derrick Takara",
       "social": "https://facebook.com/derricktakara",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhmm6coefl098hd208",
+      "convertedAt": "2026-12-10T14:02:18.409Z"
     },
     {
       "id": "prospect-muab66k1-evgzag",
@@ -48723,5 +48725,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T14:01:54.736Z"
+  "lastUpdated": "2026-12-10T14:02:20.897Z"
 }
