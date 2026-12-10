@@ -12327,10 +12327,12 @@
       "name": "Devin Archibald Devin Archibald",
       "social": "https://facebook.com/devin.archibald",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhmnk909gg4fidz25t",
+      "convertedAt": "2026-12-10T14:03:23.076Z"
     },
     {
       "id": "prospect-muab66k1-kpsgfg",
@@ -48729,5 +48731,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T14:03:06.240Z"
+  "lastUpdated": "2026-12-10T14:03:24.934Z"
 }
