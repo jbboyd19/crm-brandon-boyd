@@ -12355,10 +12355,12 @@
       "name": "Devin Simmons Devin Simmons",
       "social": "https://facebook.com/devin.simmons.37",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhmo9mehkqhmr7phhq",
+      "convertedAt": "2026-12-10T14:03:55.959Z"
     },
     {
       "id": "prospect-muab66k1-sgxjqa",
@@ -48733,5 +48735,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T14:03:42.226Z"
+  "lastUpdated": "2026-12-10T14:03:57.815Z"
 }
