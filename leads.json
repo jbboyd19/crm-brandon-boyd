@@ -30462,7 +30462,27 @@
       "addedAt": "2026-12-10T14:03:40.343Z",
       "prospectSourceId": "prospect-muab66k1-kpsgfg",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmo9mehkqhmr7phhq",
+      "name": "Devin Simmons Devin Simmons",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/devin.simmons.37",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T14:03:55.958Z",
+      "prospectSourceId": "prospect-muab66k1-xye0x0",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:03:40.343Z"
+  "lastUpdated": "2026-12-10T14:03:55.959Z"
 }
