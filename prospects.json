@@ -12341,10 +12341,12 @@
       "name": "Devin Mallonee Devin Mallonee",
       "social": "https://facebook.com/devin.mallonee",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhmnxkmavs4v5ht1gg",
+      "convertedAt": "2026-12-10T14:03:40.343Z"
     },
     {
       "id": "prospect-muab66k1-xye0x0",
@@ -48731,5 +48733,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T14:03:24.934Z"
+  "lastUpdated": "2026-12-10T14:03:42.226Z"
 }
