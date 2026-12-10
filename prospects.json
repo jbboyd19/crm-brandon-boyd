@@ -12369,10 +12369,12 @@
       "name": "Devin Smith Devin Smith",
       "social": "https://facebook.com/devin.smith.90226",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhmpb768ptsbmpmubd",
+      "convertedAt": "2026-12-10T14:04:44.658Z"
     },
     {
       "id": "prospect-muab66k1-oci19l",
@@ -48735,5 +48737,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T14:03:57.815Z"
+  "lastUpdated": "2026-12-10T14:04:46.919Z"
 }
