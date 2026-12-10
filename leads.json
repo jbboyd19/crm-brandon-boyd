@@ -30382,7 +30382,27 @@
       "addedAt": "2026-12-10T14:02:18.408Z",
       "prospectSourceId": "prospect-muab66k1-tjn3bo",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmmnzu5bvufa15n8k",
+      "name": "Devan Miles Devan Miles",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/devan.miles.37",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T14:02:41.275Z",
+      "prospectSourceId": "prospect-muab66k1-evgzag",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:02:18.409Z"
+  "lastUpdated": "2026-12-10T14:02:41.275Z"
 }
