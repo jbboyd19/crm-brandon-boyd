@@ -30562,7 +30562,27 @@
       "addedAt": "2026-12-10T14:06:02.292Z",
       "prospectSourceId": "prospect-muab66k1-ae9l7o",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmrw7q0f66nasxcesn",
+      "name": "Dianna Cory Miller Elbrader Dianna Cory Miller Elbrader",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dianna.elbrader",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T14:06:45.206Z",
+      "prospectSourceId": "prospect-muab66k1-dcooem",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:06:02.292Z"
+  "lastUpdated": "2026-12-10T14:06:45.207Z"
 }
