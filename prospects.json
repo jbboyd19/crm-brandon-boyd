@@ -12523,10 +12523,12 @@
       "name": "Dimitrije Disa Teofilovic Dimitrije Disa Teofilovic",
       "social": "https://facebook.com/dimitrijedisa.teofilovic",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhurnogaoorjjy39of",
+      "convertedAt": "2026-12-10T17:50:31.072Z"
     },
     {
       "id": "prospect-muab66k1-8rj94v",
@@ -48733,5 +48735,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T17:49:50.515Z"
+  "lastUpdated": "2026-12-10T17:50:33.526Z"
 }
