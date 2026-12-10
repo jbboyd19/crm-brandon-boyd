@@ -12481,10 +12481,12 @@
       "name": "Dijon Parker Dijon Parker",
       "social": "https://facebook.com/dijon.parker.9",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhunhdve8xde6kz2qe",
+      "convertedAt": "2026-12-10T17:47:16.291Z"
     },
     {
       "id": "prospect-muab66k1-q2ovjr",
@@ -48727,5 +48729,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T17:47:00.148Z"
+  "lastUpdated": "2026-12-10T17:47:18.475Z"
 }
