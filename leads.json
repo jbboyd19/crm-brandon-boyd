@@ -30542,7 +30542,27 @@
       "addedAt": "2026-12-10T14:05:30.503Z",
       "prospectSourceId": "prospect-muab66k1-qfmq9v",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmqz3n5pe7exijzu",
+      "name": "Diamond Khan Diamond Khan",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/diamond.khan1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T14:06:02.292Z",
+      "prospectSourceId": "prospect-muab66k1-ae9l7o",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:05:30.503Z"
+  "lastUpdated": "2026-12-10T14:06:02.292Z"
 }
