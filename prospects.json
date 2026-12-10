@@ -12299,10 +12299,12 @@
       "name": "Devan Miles Devan Miles",
       "social": "https://facebook.com/devan.miles.37",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhmmnzu5bvufa15n8k",
+      "convertedAt": "2026-12-10T14:02:41.275Z"
     },
     {
       "id": "prospect-muab66k1-p1qyhf",
@@ -48725,5 +48727,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T14:02:20.897Z"
+  "lastUpdated": "2026-12-10T14:02:43.131Z"
 }
