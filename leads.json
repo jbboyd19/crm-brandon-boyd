@@ -30302,7 +30302,27 @@
       "addedAt": "2026-12-09T19:17:09.693Z",
       "prospectSourceId": "prospect-muab66k1-s8rel7",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmfr5n6gl32qzvdhd",
+      "name": "Derrick Lowery Derrick Lowery",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dlowery8",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T13:57:18.779Z",
+      "prospectSourceId": "prospect-muab66k1-ia7fe3",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-09T19:17:09.693Z"
+  "lastUpdated": "2026-12-10T13:57:18.780Z"
 }
