@@ -30362,7 +30362,27 @@
       "addedAt": "2026-12-10T14:01:52.338Z",
       "prospectSourceId": "prospect-muab66k1-rphx8t",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmm6coefl098hd208",
+      "name": "Derrick Takara Derrick Takara",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/derricktakara",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T14:02:18.408Z",
+      "prospectSourceId": "prospect-muab66k1-tjn3bo",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:01:52.338Z"
+  "lastUpdated": "2026-12-10T14:02:18.409Z"
 }
