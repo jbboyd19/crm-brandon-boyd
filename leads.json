@@ -30682,7 +30682,27 @@
       "addedAt": "2026-12-10T17:49:28.356Z",
       "prospectSourceId": "prospect-muab66k1-q2ovjr",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhuqqtk6xyfuoacsgk",
+      "name": "Dimii Van Parijs Dimii Van Parijs",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dimiivanparijs",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T17:49:48.488Z",
+      "prospectSourceId": "prospect-muab66k1-fcytj5",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T17:49:28.356Z"
+  "lastUpdated": "2026-12-10T17:49:48.488Z"
 }
