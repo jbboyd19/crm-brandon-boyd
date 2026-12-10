@@ -30442,7 +30442,27 @@
       "addedAt": "2026-12-10T14:03:23.076Z",
       "prospectSourceId": "prospect-muab66k1-5w73oi",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmnxkmavs4v5ht1gg",
+      "name": "Devin Mallonee Devin Mallonee",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/devin.mallonee",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T14:03:40.343Z",
+      "prospectSourceId": "prospect-muab66k1-kpsgfg",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:03:23.077Z"
+  "lastUpdated": "2026-12-10T14:03:40.343Z"
 }
