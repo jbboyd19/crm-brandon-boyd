@@ -30602,7 +30602,27 @@
       "addedAt": "2026-12-10T14:07:03.891Z",
       "prospectSourceId": "prospect-muab66k1-6y7idq",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmt168rtaw6i1826",
+      "name": "Diego Camargos Diego Camargos",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/diego.camargos.5",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T14:07:38.289Z",
+      "prospectSourceId": "prospect-muab66k1-xqqm8m",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:07:03.891Z"
+  "lastUpdated": "2026-12-10T14:07:38.289Z"
 }
