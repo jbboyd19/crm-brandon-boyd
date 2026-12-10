@@ -12509,10 +12509,12 @@
       "name": "Dimii Van Parijs Dimii Van Parijs",
       "social": "https://facebook.com/dimiivanparijs",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhuqqtk6xyfuoacsgk",
+      "convertedAt": "2026-12-10T17:49:48.488Z"
     },
     {
       "id": "prospect-muab66k1-n0n9w6",
@@ -48731,5 +48733,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T17:49:30.673Z"
+  "lastUpdated": "2026-12-10T17:49:50.515Z"
 }
