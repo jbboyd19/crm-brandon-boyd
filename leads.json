@@ -30402,7 +30402,27 @@
       "addedAt": "2026-12-10T14:02:41.275Z",
       "prospectSourceId": "prospect-muab66k1-evgzag",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmn5v97l9cvr7uxdg",
+      "name": "Devereaux Adams Devereaux Adams",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/devsmoneyteam",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T14:03:04.437Z",
+      "prospectSourceId": "prospect-muab66k1-p1qyhf",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:02:41.275Z"
+  "lastUpdated": "2026-12-10T14:03:04.438Z"
 }
