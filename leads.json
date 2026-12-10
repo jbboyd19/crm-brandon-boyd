@@ -30582,7 +30582,27 @@
       "addedAt": "2026-12-10T14:06:45.206Z",
       "prospectSourceId": "prospect-muab66k1-dcooem",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxhmsamqw9bo0xsa7bj",
+      "name": "Diaz Richard Diaz Richard",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/diazrichard305",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T14:07:03.891Z",
+      "prospectSourceId": "prospect-muab66k1-6y7idq",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:06:45.207Z"
+  "lastUpdated": "2026-12-10T14:07:03.891Z"
 }
