@@ -12439,10 +12439,12 @@
       "name": "Diaz Richard Diaz Richard",
       "social": "https://facebook.com/diazrichard305",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhmsamqw9bo0xsa7bj",
+      "convertedAt": "2026-12-10T14:07:03.891Z"
     },
     {
       "id": "prospect-muab66k1-xqqm8m",
@@ -48721,5 +48723,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T14:06:46.995Z"
+  "lastUpdated": "2026-12-10T14:07:06.757Z"
 }
