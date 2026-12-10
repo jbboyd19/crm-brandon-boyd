@@ -12271,10 +12271,12 @@
       "name": "Derrick Severan Derrick Severan",
       "social": "https://facebook.com/derrick.severan",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxhmlm8io1q1itqns9",
+      "convertedAt": "2026-12-10T14:01:52.338Z"
     },
     {
       "id": "prospect-muab66k1-tjn3bo",
@@ -48721,5 +48723,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T13:58:59.642Z"
+  "lastUpdated": "2026-12-10T14:01:54.736Z"
 }
