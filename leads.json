@@ -30762,7 +30762,27 @@
       "addedAt": "2026-12-11T16:00:26.251Z",
       "prospectSourceId": "prospect-muab66k1-f0i3yy",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxj6avrj5g1fgyltfu3",
+      "name": "Dinesh Kumbhar Dinesh Kumbhar",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dinesh.kumbhar.814831",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:01:09.967Z",
+      "prospectSourceId": "prospect-muab66k1-uijkjn",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:00:26.252Z"
+  "lastUpdated": "2026-12-11T16:01:09.967Z"
 }
