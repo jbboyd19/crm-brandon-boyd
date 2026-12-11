@@ -30942,7 +30942,27 @@
       "addedAt": "2026-12-11T16:05:47.332Z",
       "prospectSourceId": "prospect-muab66k2-10krs9",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxj6hmm1h3nj82olfwc",
+      "name": "Don LaBee Don LaBee",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/chase.labee.9",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:06:24.698Z",
+      "prospectSourceId": "prospect-muab66k2-dqehzk",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:05:47.332Z"
+  "lastUpdated": "2026-12-11T16:06:24.699Z"
 }
