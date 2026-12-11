@@ -12649,10 +12649,12 @@
       "name": "Don AfricanEagle Mlonge Don AfricanEagle Mlonge",
       "social": "https://facebook.com/bicho.feras",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxj6fqupixobsorf9jn",
+      "convertedAt": "2026-12-11T16:04:56.881Z"
     },
     {
       "id": "prospect-muab66k1-ocbtk4",
@@ -48691,5 +48693,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-11T16:04:40.946Z"
+  "lastUpdated": "2026-12-11T16:04:58.988Z"
 }
