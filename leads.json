@@ -30742,7 +30742,27 @@
       "addedAt": "2026-12-11T15:57:10.482Z",
       "prospectSourceId": "prospect-muab66k1-8rj94v",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxj69y172c032wbwbdo",
+      "name": "Din Gonzalez Din Gonzalez",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/GamingEmporiumTrinidad",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:00:26.251Z",
+      "prospectSourceId": "prospect-muab66k1-f0i3yy",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-11T15:57:10.483Z"
+  "lastUpdated": "2026-12-11T16:00:26.252Z"
 }
