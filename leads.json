@@ -30802,7 +30802,27 @@
       "addedAt": "2026-12-11T16:01:39.412Z",
       "prospectSourceId": "prospect-muab66k1-l7guym",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxj6c0pl1uftk69mbme",
+      "name": "Doak Stewart Doak Stewart",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/doak.stewart",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:02:03.033Z",
+      "prospectSourceId": "prospect-muab66k1-3mz7cc",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:01:39.413Z"
+  "lastUpdated": "2026-12-11T16:02:03.033Z"
 }
