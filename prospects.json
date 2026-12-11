@@ -12537,10 +12537,12 @@
       "name": "Dimitrius Williams Dimitrius Williams",
       "social": "https://facebook.com/dimitrius.williams.3",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxj65qz6gvdp38fun",
+      "convertedAt": "2026-12-11T15:57:10.482Z"
     },
     {
       "id": "prospect-muab66k1-f0i3yy",
@@ -48735,5 +48737,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-10T17:50:33.526Z"
+  "lastUpdated": "2026-12-11T15:57:12.769Z"
 }
