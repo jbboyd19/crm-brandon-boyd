@@ -12727,18 +12727,6 @@
       "convertedAt": "2026-12-11T16:07:08.646Z"
     },
     {
-      "id": "prospect-muab66k2-esld1w",
-      "firstName": "Don Pineda",
-      "lastName": "Don Pineda",
-      "name": "Don Pineda Don Pineda",
-      "social": "https://facebook.com/donpineda.page",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k2-ab7gft",
       "firstName": "Donae Piper Jr.",
       "lastName": "Donae Piper Jr.",
@@ -48691,5 +48679,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-11T16:07:10.490Z"
+  "lastUpdated": "2026-12-11T16:07:21.694Z"
 }
