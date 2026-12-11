@@ -30922,7 +30922,27 @@
       "addedAt": "2026-12-11T16:05:19.815Z",
       "prospectSourceId": "prospect-muab66k1-ocbtk4",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxj6gts4jx8b6dusg",
+      "name": "Don Karlotti Don Karlotti",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/iamdonkarlotti",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:05:47.332Z",
+      "prospectSourceId": "prospect-muab66k2-10krs9",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:05:19.815Z"
+  "lastUpdated": "2026-12-11T16:05:47.332Z"
 }
