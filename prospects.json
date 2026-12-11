@@ -12601,18 +12601,6 @@
       "convertedAt": "2026-12-11T16:02:03.033Z"
     },
     {
-      "id": "prospect-muab66k1-2ndkim",
-      "firstName": "Dom Gates  Ford",
-      "lastName": "Dom Gates  Ford",
-      "name": "Dom Gates  Ford Dom Gates  Ford",
-      "social": "https://facebook.com/dom.ford.18",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k1-0tzr33",
       "firstName": "Dominic Allyn Stevenson",
       "lastName": "Dominic Allyn Stevenson",
@@ -48721,5 +48709,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-11T16:02:13.896Z"
+  "lastUpdated": "2026-12-11T16:02:20.980Z"
 }
