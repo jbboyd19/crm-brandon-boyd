@@ -30902,7 +30902,27 @@
       "addedAt": "2026-12-11T16:04:56.881Z",
       "prospectSourceId": "prospect-muab66k1-gixygf",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxj6g8jr6rykdid07c",
+      "name": "Don Jerry Don Jerry",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/odung",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:05:19.815Z",
+      "prospectSourceId": "prospect-muab66k1-ocbtk4",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:04:56.882Z"
+  "lastUpdated": "2026-12-11T16:05:19.815Z"
 }
