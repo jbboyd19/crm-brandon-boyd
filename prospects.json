@@ -12713,18 +12713,6 @@
       "convertedAt": "2026-12-11T16:06:41.999Z"
     },
     {
-      "id": "prospect-muab66k2-4n23ki",
-      "firstName": "Don McNulty",
-      "lastName": "Don McNulty",
-      "name": "Don McNulty Don McNulty",
-      "social": "https://facebook.com/don.mcnulty.9887",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k2-er9k2m",
       "firstName": "Don Nicholson",
       "lastName": "Don Nicholson",
@@ -48701,5 +48689,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-11T16:06:43.683Z"
+  "lastUpdated": "2026-12-11T16:06:55.327Z"
 }
