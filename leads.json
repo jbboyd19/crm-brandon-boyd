@@ -30782,7 +30782,27 @@
       "addedAt": "2026-12-11T16:01:09.967Z",
       "prospectSourceId": "prospect-muab66k1-uijkjn",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxj6bihgklz58kr9xp",
+      "name": "Diosnedy Pelegrin Diosnedy Pelegrin",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/diosnedy.pelegrin",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:01:39.412Z",
+      "prospectSourceId": "prospect-muab66k1-l7guym",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:01:09.967Z"
+  "lastUpdated": "2026-12-11T16:01:39.413Z"
 }
