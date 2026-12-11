@@ -30962,7 +30962,27 @@
       "addedAt": "2026-12-11T16:06:24.698Z",
       "prospectSourceId": "prospect-muab66k2-dqehzk",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxj6hzynytwn583d39c",
+      "name": "Don Lake Don Lake",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/don.lake.73",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:06:41.999Z",
+      "prospectSourceId": "prospect-muab66k2-heciau",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:06:24.699Z"
+  "lastUpdated": "2026-12-11T16:06:42.000Z"
 }
