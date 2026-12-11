@@ -30982,7 +30982,27 @@
       "addedAt": "2026-12-11T16:06:41.999Z",
       "prospectSourceId": "prospect-muab66k2-heciau",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxj6ikitxgkipxi36mg",
+      "name": "Don Nicholson Don Nicholson",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/steve.nicholson.5851",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:07:08.646Z",
+      "prospectSourceId": "prospect-muab66k2-er9k2m",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:06:42.000Z"
+  "lastUpdated": "2026-12-11T16:07:08.646Z"
 }
