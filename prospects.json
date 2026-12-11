@@ -12559,18 +12559,6 @@
       "convertedAt": "2026-12-11T16:00:26.251Z"
     },
     {
-      "id": "prospect-muab66k1-s5sy7t",
-      "firstName": "Dineo Lorraine Motlhabi",
-      "lastName": "Dineo Lorraine Motlhabi",
-      "name": "Dineo Lorraine Motlhabi Dineo Lorraine Motlhabi",
-      "social": "https://facebook.com/dineolorraine.motlhabi",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k1-uijkjn",
       "firstName": "Dinesh Kumbhar",
       "lastName": "Dinesh Kumbhar",
@@ -48739,5 +48727,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-11T16:00:28.555Z"
+  "lastUpdated": "2026-12-11T16:00:41.015Z"
 }
