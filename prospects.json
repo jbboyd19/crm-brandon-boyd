@@ -12565,10 +12565,12 @@
       "name": "Dinesh Kumbhar Dinesh Kumbhar",
       "social": "https://facebook.com/dinesh.kumbhar.814831",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxj6avrj5g1fgyltfu3",
+      "convertedAt": "2026-12-11T16:01:09.967Z"
     },
     {
       "id": "prospect-muab66k1-l7guym",
@@ -48727,5 +48729,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-11T16:00:41.015Z"
+  "lastUpdated": "2026-12-11T16:01:11.671Z"
 }
