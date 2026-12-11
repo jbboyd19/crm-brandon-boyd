@@ -30722,7 +30722,27 @@
       "addedAt": "2026-12-10T17:50:31.072Z",
       "prospectSourceId": "prospect-muab66k1-n0n9w6",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxj65qz6gvdp38fun",
+      "name": "Dimitrius Williams Dimitrius Williams",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dimitrius.williams.3",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T15:57:10.482Z",
+      "prospectSourceId": "prospect-muab66k1-8rj94v",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-10T17:50:31.073Z"
+  "lastUpdated": "2026-12-11T15:57:10.483Z"
 }
