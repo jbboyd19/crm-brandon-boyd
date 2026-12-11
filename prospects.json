@@ -12719,10 +12719,12 @@
       "name": "Don Nicholson Don Nicholson",
       "social": "https://facebook.com/steve.nicholson.5851",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxj6ikitxgkipxi36mg",
+      "convertedAt": "2026-12-11T16:07:08.646Z"
     },
     {
       "id": "prospect-muab66k2-esld1w",
@@ -48689,5 +48691,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-11T16:06:55.327Z"
+  "lastUpdated": "2026-12-11T16:07:10.490Z"
 }
