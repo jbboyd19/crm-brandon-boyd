@@ -30882,7 +30882,27 @@
       "addedAt": "2026-12-11T16:04:18.744Z",
       "prospectSourceId": "prospect-muab66k1-e7b8wt",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxj6fqupixobsorf9jn",
+      "name": "Don AfricanEagle Mlonge Don AfricanEagle Mlonge",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/bicho.feras",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:04:56.881Z",
+      "prospectSourceId": "prospect-muab66k1-gixygf",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:04:18.745Z"
+  "lastUpdated": "2026-12-11T16:04:56.882Z"
 }
