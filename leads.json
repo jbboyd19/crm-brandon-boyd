@@ -30842,7 +30842,27 @@
       "addedAt": "2026-12-11T16:02:47.700Z",
       "prospectSourceId": "prospect-muab66k1-0tzr33",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxj6ee5jc7dvknwb25t",
+      "name": "Dominic Mastrocinque Dominic Mastrocinque",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dominic.mastrocinque.953692",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:03:53.767Z",
+      "prospectSourceId": "prospect-muab66k1-7akmt3",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:02:47.701Z"
+  "lastUpdated": "2026-12-11T16:03:53.768Z"
 }
