@@ -12635,10 +12635,12 @@
       "name": "Dominick Felix Dominick Felix",
       "social": "https://facebook.com/dominickpfelix",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxj6exfcb1b1y5my06i",
+      "convertedAt": "2026-12-11T16:04:18.744Z"
     },
     {
       "id": "prospect-muab66k1-5e4xor",
@@ -48713,5 +48715,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-11T16:03:56.126Z"
+  "lastUpdated": "2026-12-11T16:04:20.903Z"
 }
