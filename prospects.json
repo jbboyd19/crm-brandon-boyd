@@ -12663,10 +12663,12 @@
       "name": "Don Jerry Don Jerry",
       "social": "https://facebook.com/odung",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxj6g8jr6rykdid07c",
+      "convertedAt": "2026-12-11T16:05:19.815Z"
     },
     {
       "id": "prospect-muab66k2-10krs9",
@@ -48693,5 +48695,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-11T16:04:58.988Z"
+  "lastUpdated": "2026-12-11T16:05:21.369Z"
 }
