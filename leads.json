@@ -30822,7 +30822,27 @@
       "addedAt": "2026-12-11T16:02:03.033Z",
       "prospectSourceId": "prospect-muab66k1-3mz7cc",
       "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
+    },
+    {
+      "id": "mxj6cz6cd0y3yvofuc",
+      "name": "Dominic Allyn Stevenson Dominic Allyn Stevenson",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/CapricornAwareness",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:02:47.700Z",
+      "prospectSourceId": "prospect-muab66k1-0tzr33",
+      "prospectUploadedAt": "2026-09-20T21:08:26.161Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:02:03.033Z"
+  "lastUpdated": "2026-12-11T16:02:47.701Z"
 }
