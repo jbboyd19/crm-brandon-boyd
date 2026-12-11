@@ -12579,10 +12579,12 @@
       "name": "Diosnedy Pelegrin Diosnedy Pelegrin",
       "social": "https://facebook.com/diosnedy.pelegrin",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxj6bihgklz58kr9xp",
+      "convertedAt": "2026-12-11T16:01:39.413Z"
     },
     {
       "id": "prospect-muab66k1-3mz7cc",
@@ -48729,5 +48731,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-11T16:01:11.671Z"
+  "lastUpdated": "2026-12-11T16:01:41.090Z"
 }
