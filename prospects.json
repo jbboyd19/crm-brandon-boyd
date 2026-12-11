@@ -12643,18 +12643,6 @@
       "convertedAt": "2026-12-11T16:04:18.744Z"
     },
     {
-      "id": "prospect-muab66k1-2167nv",
-      "firstName": "Dominique Ford",
-      "lastName": "Dominique Ford",
-      "name": "Dominique Ford Dominique Ford",
-      "social": "https://facebook.com/dominique.b.ford",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.161Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k1-gixygf",
       "firstName": "Don AfricanEagle Mlonge",
       "lastName": "Don AfricanEagle Mlonge",
@@ -48703,5 +48691,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-11T16:04:35.095Z"
+  "lastUpdated": "2026-12-11T16:04:40.946Z"
 }
