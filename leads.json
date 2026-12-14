@@ -31242,7 +31242,27 @@
       "addedAt": "2026-12-14T14:39:43.178Z",
       "prospectSourceId": "prospect-muab66k2-njl0dq",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxndqhbn48i8ma34799",
+      "name": "Dorothy Solomon Dorothy Solomon",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dorothy.solomon.334",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-14",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-14",
+      "dateAdded": "2026-12-14",
+      "addedAt": "2026-12-14T14:40:19.763Z",
+      "prospectSourceId": "prospect-muab66k2-aor2o6",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-14T14:39:43.179Z"
+  "lastUpdated": "2026-12-14T14:40:19.763Z"
 }
