@@ -31062,7 +31062,27 @@
       "addedAt": "2026-12-14T14:32:06.414Z",
       "prospectSourceId": "prospect-muab66k2-v0ewxr",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxndgdks7notueb95vj",
+      "name": "Donald Givens Donald Givens",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/Simonsez557",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-14",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-14",
+      "dateAdded": "2026-12-14",
+      "addedAt": "2026-12-14T14:32:28.348Z",
+      "prospectSourceId": "prospect-muab66k2-zcvesy",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-14T14:32:06.414Z"
+  "lastUpdated": "2026-12-14T14:32:28.349Z"
 }
