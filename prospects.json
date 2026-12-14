@@ -12811,18 +12811,6 @@
       "convertedAt": "2026-12-14T14:33:06.531Z"
     },
     {
-      "id": "prospect-muab66k2-isp57q",
-      "firstName": "Donnie Legacy",
-      "lastName": "Donnie Legacy",
-      "name": "Donnie Legacy Donnie Legacy",
-      "social": "https://facebook.com/donnie.legacy.7",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k2-4ajc6m",
       "firstName": "Donny Kong",
       "lastName": "Donny Kong",
@@ -48691,5 +48679,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-14T14:33:08.123Z"
+  "lastUpdated": "2026-12-14T14:33:22.379Z"
 }
