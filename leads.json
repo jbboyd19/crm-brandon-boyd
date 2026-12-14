@@ -31442,7 +31442,27 @@
       "addedAt": "2026-12-14T20:23:11.999Z",
       "prospectSourceId": "prospect-muab66k2-uexc57",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxnq0c2la9hp7asmibe",
+      "name": "Dr-Lawrence James Dr-Lawrence James",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/drlawrencejames1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-14",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-14",
+      "dateAdded": "2026-12-14",
+      "addedAt": "2026-12-14T20:23:54.910Z",
+      "prospectSourceId": "prospect-muab66k2-hfv34m",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-14T20:23:11.999Z"
+  "lastUpdated": "2026-12-14T20:23:54.910Z"
 }
