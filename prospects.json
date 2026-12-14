@@ -12859,10 +12859,12 @@
       "name": "Donte L Jobes Donte L Jobes",
       "social": "https://facebook.com/coachjobes",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxndod1a7nf3e7ngx17",
+      "convertedAt": "2026-12-14T14:38:40.894Z"
     },
     {
       "id": "prospect-muab66k2-sxpb0d",
@@ -48661,5 +48663,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-14T14:37:11.542Z"
+  "lastUpdated": "2026-12-14T14:38:43.586Z"
 }
