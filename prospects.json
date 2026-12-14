@@ -12761,10 +12761,12 @@
       "name": "Donald G Myers Donald G Myers",
       "social": "https://facebook.com/DonLoveAudey",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxndfwnii8wftacnlea",
+      "convertedAt": "2026-12-14T14:32:06.414Z"
     },
     {
       "id": "prospect-muab66k2-zcvesy",
@@ -48683,5 +48685,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-14T14:31:47.347Z"
+  "lastUpdated": "2026-12-14T14:32:08.383Z"
 }
