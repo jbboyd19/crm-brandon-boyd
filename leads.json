@@ -31382,7 +31382,27 @@
       "addedAt": "2026-12-14T20:22:17.160Z",
       "prospectSourceId": "prospect-muab66k2-4cq0nj",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxnpyoswjvqfi1brb5",
+      "name": "Doug Sewell Doug Sewell",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/doug.sewell1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-14",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-14",
+      "dateAdded": "2026-12-14",
+      "addedAt": "2026-12-14T20:22:38.096Z",
+      "prospectSourceId": "prospect-muab66k2-2lyxcx",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-14T20:22:17.161Z"
+  "lastUpdated": "2026-12-14T20:22:38.097Z"
 }
