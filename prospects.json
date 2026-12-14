@@ -12943,10 +12943,12 @@
       "name": "Doug Durham Doug Durham",
       "social": "https://facebook.com/ddurham105",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxnl0f9dc17uahbu1z",
+      "convertedAt": "2026-12-14T18:04:00.961Z"
     },
     {
       "id": "prospect-muab66k2-pseglr",
@@ -48649,5 +48651,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-14T14:42:30.626Z"
+  "lastUpdated": "2026-12-14T18:04:03.204Z"
 }
