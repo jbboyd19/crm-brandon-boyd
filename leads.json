@@ -31202,7 +31202,27 @@
       "addedAt": "2026-12-14T14:38:40.894Z",
       "prospectSourceId": "prospect-muab66k2-zyeszg",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxndoraszxir05q9so",
+      "name": "Donte Taylor Donte Taylor",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dontedtaylor",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-14",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-14",
+      "dateAdded": "2026-12-14",
+      "addedAt": "2026-12-14T14:38:59.380Z",
+      "prospectSourceId": "prospect-muab66k2-sxpb0d",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-14T14:38:40.895Z"
+  "lastUpdated": "2026-12-14T14:38:59.380Z"
 }
