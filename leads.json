@@ -31322,7 +31322,27 @@
       "addedAt": "2026-12-14T18:04:00.961Z",
       "prospectSourceId": "prospect-muab66k2-ie9lx7",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxnpx9uogddfh7ckwet",
+      "name": "Doug Goad Doug Goad",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/doug.goad",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-14",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-14",
+      "dateAdded": "2026-12-14",
+      "addedAt": "2026-12-14T20:21:32.064Z",
+      "prospectSourceId": "prospect-muab66k2-pseglr",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-14T18:04:00.962Z"
+  "lastUpdated": "2026-12-14T20:21:32.065Z"
 }
