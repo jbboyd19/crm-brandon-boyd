@@ -31142,7 +31142,27 @@
       "addedAt": "2026-12-14T14:33:49.100Z",
       "prospectSourceId": "prospect-muab66k2-4ajc6m",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxndlknygyi87i5wvii",
+      "name": "Donta Batts Donta Batts",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/donta.batts.5",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-14",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-14",
+      "dateAdded": "2026-12-14",
+      "addedAt": "2026-12-14T14:36:30.814Z",
+      "prospectSourceId": "prospect-muab66k2-h2pqyf",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-14T14:33:49.100Z"
+  "lastUpdated": "2026-12-14T14:36:30.814Z"
 }
