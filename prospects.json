@@ -12937,18 +12937,6 @@
       "convertedAt": "2026-12-14T14:41:41.374Z"
     },
     {
-      "id": "prospect-muab66k2-bx64fq",
-      "firstName": "Doug Dough",
-      "lastName": "Doug Dough",
-      "name": "Doug Dough Doug Dough",
-      "social": "https://facebook.com/doug.dough.568",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k2-ie9lx7",
       "firstName": "Doug Durham",
       "lastName": "Doug Durham",
@@ -48661,5 +48649,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-14T14:41:43.763Z"
+  "lastUpdated": "2026-12-14T14:42:30.626Z"
 }
