@@ -12901,10 +12901,12 @@
       "name": "Dorothy Solomon Dorothy Solomon",
       "social": "https://facebook.com/dorothy.solomon.334",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxndqhbn48i8ma34799",
+      "convertedAt": "2026-12-14T14:40:19.763Z"
     },
     {
       "id": "prospect-muab66k2-20d59a",
@@ -48655,5 +48657,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-14T14:40:00.326Z"
+  "lastUpdated": "2026-12-14T14:40:21.647Z"
 }
