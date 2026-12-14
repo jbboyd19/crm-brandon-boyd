@@ -31282,7 +31282,27 @@
       "addedAt": "2026-12-14T14:41:03.096Z",
       "prospectSourceId": "prospect-muab66k2-20d59a",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxnds8amaf77tmvfon",
+      "name": "Doug Anderson Doug Anderson",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/iamdouganderson",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-14",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-14",
+      "dateAdded": "2026-12-14",
+      "addedAt": "2026-12-14T14:41:41.374Z",
+      "prospectSourceId": "prospect-muab66k2-fg2nlm",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-14T14:41:03.097Z"
+  "lastUpdated": "2026-12-14T14:41:41.374Z"
 }
