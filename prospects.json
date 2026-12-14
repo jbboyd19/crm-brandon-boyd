@@ -12789,10 +12789,12 @@
       "name": "Donald O Dell Donald O Dell",
       "social": "https://facebook.com/donnie.odell.5",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxndgsv8r2j1vsrtc6n",
+      "convertedAt": "2026-12-14T14:32:48.164Z"
     },
     {
       "id": "prospect-muab66k2-sfqlc4",
@@ -48687,5 +48689,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-14T14:32:29.991Z"
+  "lastUpdated": "2026-12-14T14:32:50.081Z"
 }
