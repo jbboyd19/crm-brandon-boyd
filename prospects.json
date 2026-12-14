@@ -13013,10 +13013,12 @@
       "name": "Douglas Graham Wesbee Douglas Graham Wesbee",
       "social": "https://facebook.com/douglas.grahamwesbee.9",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxnpz0yf644yawtmxx7",
+      "convertedAt": "2026-12-14T20:22:53.848Z"
     },
     {
       "id": "prospect-muab66k2-uexc57",
@@ -48659,5 +48661,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-14T20:22:39.947Z"
+  "lastUpdated": "2026-12-14T20:22:55.594Z"
 }
