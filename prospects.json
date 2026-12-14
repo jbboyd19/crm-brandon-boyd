@@ -12915,10 +12915,12 @@
       "name": "Dorsey Lunn Dorsey Lunn",
       "social": "https://facebook.com/dorsey.lunn123",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxndrercxb7bbd5dlu8",
+      "convertedAt": "2026-12-14T14:41:03.096Z"
     },
     {
       "id": "prospect-muab66k2-fg2nlm",
@@ -48657,5 +48659,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-14T14:40:21.647Z"
+  "lastUpdated": "2026-12-14T14:41:05.490Z"
 }
