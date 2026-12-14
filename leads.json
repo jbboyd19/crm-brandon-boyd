@@ -31362,7 +31362,27 @@
       "addedAt": "2026-12-14T20:21:56.597Z",
       "prospectSourceId": "prospect-muab66k2-jma5w4",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxnpy8ncomy41kptq3d",
+      "name": "Doug Mitchell Doug Mitchell",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/DougJMitchell",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-14",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-14",
+      "dateAdded": "2026-12-14",
+      "addedAt": "2026-12-14T20:22:17.160Z",
+      "prospectSourceId": "prospect-muab66k2-4cq0nj",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-14T20:21:56.597Z"
+  "lastUpdated": "2026-12-14T20:22:17.161Z"
 }
