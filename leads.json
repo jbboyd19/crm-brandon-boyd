@@ -31422,7 +31422,27 @@
       "addedAt": "2026-12-14T20:22:53.847Z",
       "prospectSourceId": "prospect-muab66k2-x3s0yw",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxnpzeyn2al8enmonn7",
+      "name": "Doyin Yesufu Doyin Yesufu",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/doyin.yesufu",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-14",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-14",
+      "dateAdded": "2026-12-14",
+      "addedAt": "2026-12-14T20:23:11.999Z",
+      "prospectSourceId": "prospect-muab66k2-uexc57",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-14T20:22:53.848Z"
+  "lastUpdated": "2026-12-14T20:23:11.999Z"
 }
