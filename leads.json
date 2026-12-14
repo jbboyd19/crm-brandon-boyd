@@ -31022,7 +31022,27 @@
       "addedAt": "2026-12-11T16:07:54.360Z",
       "prospectSourceId": "prospect-muab66k2-ab7gft",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxndfg566t6clizirmc",
+      "name": "Donald Barker Donald Barker",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/donald.barker.1428",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-14",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-14",
+      "dateAdded": "2026-12-14",
+      "addedAt": "2026-12-14T14:31:45.018Z",
+      "prospectSourceId": "prospect-muab66k2-3vsj35",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:07:54.360Z"
+  "lastUpdated": "2026-12-14T14:31:45.019Z"
 }
