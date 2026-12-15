@@ -13195,10 +13195,12 @@
       "name": "Dudu Alvarenga Dudu Alvarenga",
       "social": "https://facebook.com/dudu.alvarenga.1",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxp7s0iharymjilmpcq",
+      "convertedAt": "2026-12-15T21:29:05.946Z"
     },
     {
       "id": "prospect-muab66k2-eg93nt",
@@ -48601,5 +48603,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-15T21:28:38.843Z"
+  "lastUpdated": "2026-12-15T21:29:10.481Z"
 }
