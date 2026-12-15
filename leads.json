@@ -31622,7 +31622,27 @@
       "addedAt": "2026-12-15T21:26:14.362Z",
       "prospectSourceId": "prospect-muab66k2-o8f0hl",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxp7p4jgxwe19gbhomf",
+      "name": "Drew Taylor Drew Taylor",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/drewTtaylor",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-15",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-15",
+      "dateAdded": "2026-12-15",
+      "addedAt": "2026-12-15T21:26:51.196Z",
+      "prospectSourceId": "prospect-muab66k2-nc70bz",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-15T21:26:14.362Z"
+  "lastUpdated": "2026-12-15T21:26:51.196Z"
 }
