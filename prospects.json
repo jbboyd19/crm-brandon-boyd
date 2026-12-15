@@ -13077,18 +13077,6 @@
       "convertedAt": "2026-12-15T21:21:18.080Z"
     },
     {
-      "id": "prospect-muab66k2-0so3f8",
-      "firstName": "DrBrandy Davis",
-      "lastName": "DrBrandy Davis",
-      "name": "DrBrandy Davis DrBrandy Davis",
-      "social": "https://facebook.com/brandy.davis.92775838",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k2-gbbhv5",
       "firstName": "DrChris Simmons",
       "lastName": "DrChris Simmons",
@@ -48669,5 +48657,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-15T21:21:23.079Z"
+  "lastUpdated": "2026-12-15T21:22:03.846Z"
 }
