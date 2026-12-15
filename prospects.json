@@ -13083,10 +13083,12 @@
       "name": "DrChris Simmons DrChris Simmons",
       "social": "https://facebook.com/drchris.simmons.2025",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxp7jlmsyejd4fp5zuq",
+      "convertedAt": "2026-12-15T21:22:33.412Z"
     },
     {
       "id": "prospect-muab66k2-r84vt9",
@@ -48657,5 +48659,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-15T21:22:03.846Z"
+  "lastUpdated": "2026-12-15T21:22:38.706Z"
 }
