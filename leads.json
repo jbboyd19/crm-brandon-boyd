@@ -31502,7 +31502,27 @@
       "addedAt": "2026-12-15T21:21:18.080Z",
       "prospectSourceId": "prospect-muab66k2-9gzjve",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxp7jlmsyejd4fp5zuq",
+      "name": "DrChris Simmons DrChris Simmons",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/drchris.simmons.2025",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-15",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-15",
+      "dateAdded": "2026-12-15",
+      "addedAt": "2026-12-15T21:22:33.412Z",
+      "prospectSourceId": "prospect-muab66k2-gbbhv5",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-15T21:21:18.081Z"
+  "lastUpdated": "2026-12-15T21:22:33.412Z"
 }
