@@ -13251,10 +13251,12 @@
       "name": "Dustin Bay Dustin Bay",
       "social": "https://facebook.com/dustin.bay.9",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxp9hfsq9dfr5oucc4p",
+      "convertedAt": "2026-12-15T22:16:51.770Z"
     },
     {
       "id": "prospect-muab66k2-ejmuz1",
@@ -48609,5 +48611,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-15T21:30:56.962Z"
+  "lastUpdated": "2026-12-15T22:16:59.006Z"
 }
