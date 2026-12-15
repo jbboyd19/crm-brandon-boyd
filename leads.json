@@ -31722,7 +31722,27 @@
       "addedAt": "2026-12-15T21:30:20.961Z",
       "prospectSourceId": "prospect-muab66k2-u8zgb8",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxp7ubu0qxyqdxaajl",
+      "name": "Duran McDaniel Duran McDaniel",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/duran.mcdaniel",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-15",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-15",
+      "dateAdded": "2026-12-15",
+      "addedAt": "2026-12-15T21:30:53.928Z",
+      "prospectSourceId": "prospect-muab66k2-elsd9q",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-15T21:30:20.961Z"
+  "lastUpdated": "2026-12-15T21:30:53.928Z"
 }
