@@ -13097,10 +13097,12 @@
       "name": "Dre Freeman Dre Freeman",
       "social": "https://facebook.com/andreafocz.freeman",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxp7kug9ejmvm4t0pfr",
+      "convertedAt": "2026-12-15T21:23:31.498Z"
     },
     {
       "id": "prospect-muab66k2-s0sxqw",
@@ -48623,5 +48625,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-15T21:23:10.096Z"
+  "lastUpdated": "2026-12-15T21:23:35.403Z"
 }
