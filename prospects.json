@@ -13237,10 +13237,12 @@
       "name": "Duran McDaniel Duran McDaniel",
       "social": "https://facebook.com/duran.mcdaniel",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxp7ubu0qxyqdxaajl",
+      "convertedAt": "2026-12-15T21:30:53.928Z"
     },
     {
       "id": "prospect-muab66k2-4p5ktn",
@@ -48607,5 +48609,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-15T21:30:25.618Z"
+  "lastUpdated": "2026-12-15T21:30:56.962Z"
 }
