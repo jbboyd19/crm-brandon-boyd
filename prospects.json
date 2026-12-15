@@ -13105,18 +13105,6 @@
       "convertedAt": "2026-12-15T21:23:31.498Z"
     },
     {
-      "id": "prospect-muab66k2-s0sxqw",
-      "firstName": "Dre Perez",
-      "lastName": "Dre Perez",
-      "name": "Dre Perez Dre Perez",
-      "social": "https://facebook.com/dre.pizzle",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k2-52mbd2",
       "firstName": "Drew Backus",
       "lastName": "Drew Backus",
@@ -48625,5 +48613,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-15T21:23:35.403Z"
+  "lastUpdated": "2026-12-15T21:23:52.230Z"
 }
