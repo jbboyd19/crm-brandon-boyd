@@ -31742,7 +31742,27 @@
       "addedAt": "2026-12-15T21:30:53.928Z",
       "prospectSourceId": "prospect-muab66k2-elsd9q",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxp9hfsq9dfr5oucc4p",
+      "name": "Dustin Bay Dustin Bay",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dustin.bay.9",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-15",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-15",
+      "dateAdded": "2026-12-15",
+      "addedAt": "2026-12-15T22:16:51.770Z",
+      "prospectSourceId": "prospect-muab66k2-4p5ktn",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-15T21:30:53.928Z"
+  "lastUpdated": "2026-12-15T22:16:51.771Z"
 }
