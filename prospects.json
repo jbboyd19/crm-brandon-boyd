@@ -13209,10 +13209,12 @@
       "name": "Duke Pierre Duke Pierre",
       "social": "https://facebook.com/sheed.jhuuhurr",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxp7srooe0kvy4907mw",
+      "convertedAt": "2026-12-15T21:29:41.160Z"
     },
     {
       "id": "prospect-muab66k2-u8zgb8",
@@ -48603,5 +48605,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-15T21:29:10.481Z"
+  "lastUpdated": "2026-12-15T21:29:45.160Z"
 }
