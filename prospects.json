@@ -13223,10 +13223,12 @@
       "name": "Duncan James Duncan James",
       "social": "https://facebook.com/duncan.james.102",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxp7tme8tlbwygai6xo",
+      "convertedAt": "2026-12-15T21:30:20.961Z"
     },
     {
       "id": "prospect-muab66k2-elsd9q",
@@ -48605,5 +48607,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-15T21:29:45.160Z"
+  "lastUpdated": "2026-12-15T21:30:25.618Z"
 }
