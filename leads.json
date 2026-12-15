@@ -31542,7 +31542,27 @@
       "addedAt": "2026-12-15T21:23:31.498Z",
       "prospectSourceId": "prospect-muab66k2-yfn4uy",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxp7lvmptcvbyk4yjw",
+      "name": "Drew Backus Drew Backus",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/drew.backus1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-15",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-15",
+      "dateAdded": "2026-12-15",
+      "addedAt": "2026-12-15T21:24:19.681Z",
+      "prospectSourceId": "prospect-muab66k2-52mbd2",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-15T21:23:31.498Z"
+  "lastUpdated": "2026-12-15T21:24:19.682Z"
 }
