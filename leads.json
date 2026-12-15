@@ -31522,7 +31522,27 @@
       "addedAt": "2026-12-15T21:22:33.412Z",
       "prospectSourceId": "prospect-muab66k2-gbbhv5",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxp7kug9ejmvm4t0pfr",
+      "name": "Dre Freeman Dre Freeman",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/andreafocz.freeman",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-15",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-15",
+      "dateAdded": "2026-12-15",
+      "addedAt": "2026-12-15T21:23:31.498Z",
+      "prospectSourceId": "prospect-muab66k2-yfn4uy",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-15T21:22:33.412Z"
+  "lastUpdated": "2026-12-15T21:23:31.498Z"
 }
