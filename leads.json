@@ -31682,7 +31682,27 @@
       "addedAt": "2026-12-15T21:29:05.946Z",
       "prospectSourceId": "prospect-muab66k2-zcb0b0",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxp7srooe0kvy4907mw",
+      "name": "Duke Pierre Duke Pierre",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/sheed.jhuuhurr",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-15",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-15",
+      "dateAdded": "2026-12-15",
+      "addedAt": "2026-12-15T21:29:41.160Z",
+      "prospectSourceId": "prospect-muab66k2-eg93nt",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-15T21:29:05.946Z"
+  "lastUpdated": "2026-12-15T21:29:41.161Z"
 }
