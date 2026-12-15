@@ -31462,7 +31462,27 @@
       "addedAt": "2026-12-14T20:23:54.910Z",
       "prospectSourceId": "prospect-muab66k2-hfv34m",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxp70hzhszumhpyovy",
+      "name": "DrAjay Komandur DrAjay Komandur",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/DrAjayKKomandur",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-15",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-15",
+      "dateAdded": "2026-12-15",
+      "addedAt": "2026-12-15T21:07:42.221Z",
+      "prospectSourceId": "prospect-muab66k2-xm3ept",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-14T20:23:54.910Z"
+  "lastUpdated": "2026-12-15T21:07:42.222Z"
 }
