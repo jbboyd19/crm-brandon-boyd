@@ -13111,10 +13111,12 @@
       "name": "Drew Backus Drew Backus",
       "social": "https://facebook.com/drew.backus1",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxp7lvmptcvbyk4yjw",
+      "convertedAt": "2026-12-15T21:24:19.682Z"
     },
     {
       "id": "prospect-muab66k2-m1h3rf",
@@ -48613,5 +48615,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-15T21:23:52.230Z"
+  "lastUpdated": "2026-12-15T21:24:25.255Z"
 }
