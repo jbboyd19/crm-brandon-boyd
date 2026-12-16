@@ -32022,7 +32022,27 @@
       "addedAt": "2026-12-16T17:52:52.488Z",
       "prospectSourceId": "prospect-muab66k2-xvg67y",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxqfiuvm43teqejtqtm",
+      "name": "Earvin Minton Earvin Minton",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/network.city",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T17:53:41.842Z",
+      "prospectSourceId": "prospect-muab66k2-nr7lpn",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-16T17:52:52.489Z"
+  "lastUpdated": "2026-12-16T17:53:41.843Z"
 }
