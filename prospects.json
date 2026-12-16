@@ -13441,18 +13441,6 @@
       "convertedAt": "2026-12-16T17:52:52.488Z"
     },
     {
-      "id": "prospect-muab66k2-fj6baz",
-      "firstName": "Earl Yamoah",
-      "lastName": "Earl Yamoah",
-      "name": "Earl Yamoah Earl Yamoah",
-      "social": "https://facebook.com/earl.yamoah",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k2-vrgtpj",
       "firstName": "Earn Easycash",
       "lastName": "Earn Easycash",
@@ -48577,5 +48565,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-16T17:53:08.656Z"
+  "lastUpdated": "2026-12-16T17:53:16.439Z"
 }
