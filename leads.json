@@ -31942,7 +31942,27 @@
       "addedAt": "2026-12-16T17:09:50.765Z",
       "prospectSourceId": "prospect-muab66k2-zsnqts",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxqf4gv637udurezytw",
+      "name": "Dwayne Wilson Dwayne Wilson",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dwayne.ceo",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T17:42:30.498Z",
+      "prospectSourceId": "prospect-muab66k2-rggdv5",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-16T17:09:50.765Z"
+  "lastUpdated": "2026-12-16T17:42:30.499Z"
 }
