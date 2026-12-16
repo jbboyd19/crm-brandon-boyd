@@ -31902,7 +31902,27 @@
       "addedAt": "2026-12-16T17:08:52.466Z",
       "prospectSourceId": "prospect-muab66k2-y2u3ep",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxqdxtw1fy1844yetu",
+      "name": "Dwayne Lodge Dwayne Lodge",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dwayne.lodge.7",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T17:09:21.169Z",
+      "prospectSourceId": "prospect-muab66k2-ie6927",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-16T17:08:52.466Z"
+  "lastUpdated": "2026-12-16T17:09:21.170Z"
 }
