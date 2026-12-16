@@ -13265,10 +13265,12 @@
       "name": "Dustin DeVaughn Dustin DeVaughn",
       "social": "https://facebook.com/dusty.devaughn",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxqdiovd718ckv8d409",
+      "convertedAt": "2026-12-16T16:57:34.826Z"
     },
     {
       "id": "prospect-muab66k2-wmf3q2",
@@ -48599,5 +48601,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-15T22:23:58.020Z"
+  "lastUpdated": "2026-12-16T16:57:38.325Z"
 }
