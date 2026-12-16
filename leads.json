@@ -31842,7 +31842,27 @@
       "addedAt": "2026-12-16T16:59:23.906Z",
       "prospectSourceId": "prospect-muab66k2-ckh1zz",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxqdlkdqc9y7fvout5r",
+      "name": "Dwayne Dixon Dwayne Dixon",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/richmindq",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T16:59:48.974Z",
+      "prospectSourceId": "prospect-muab66k2-31riz1",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-16T16:59:23.907Z"
+  "lastUpdated": "2026-12-16T16:59:48.974Z"
 }
