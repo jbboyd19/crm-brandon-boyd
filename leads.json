@@ -31822,7 +31822,27 @@
       "addedAt": "2026-12-16T16:58:23.889Z",
       "prospectSourceId": "prospect-muab66k2-q11x2l",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxqdl11egbafl8ykj77",
+      "name": "Dwayne Campbell Dwayne Campbell",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dac081260",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T16:59:23.906Z",
+      "prospectSourceId": "prospect-muab66k2-ckh1zz",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-16T16:58:23.890Z"
+  "lastUpdated": "2026-12-16T16:59:23.907Z"
 }
