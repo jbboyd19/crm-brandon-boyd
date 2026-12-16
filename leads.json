@@ -31862,7 +31862,27 @@
       "addedAt": "2026-12-16T16:59:48.974Z",
       "prospectSourceId": "prospect-muab66k2-31riz1",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxqdm45ajg7g56i14sf",
+      "name": "Dwayne Elam Dwayne Elam",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dwayne.elam",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T17:00:14.590Z",
+      "prospectSourceId": "prospect-muab66k2-wdgi3a",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-16T16:59:48.974Z"
+  "lastUpdated": "2026-12-16T17:00:14.591Z"
 }
