@@ -13349,10 +13349,12 @@
       "name": "Dwayne L Townsend Sr. Dwayne L Townsend Sr.",
       "social": "https://facebook.com/dwaynetaxdudetownsend",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxqdx7qq309ha7ghsmu",
+      "convertedAt": "2026-12-16T17:08:52.466Z"
     },
     {
       "id": "prospect-muab66k2-ie6927",
@@ -48599,5 +48601,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-16T17:00:16.404Z"
+  "lastUpdated": "2026-12-16T17:08:54.818Z"
 }
