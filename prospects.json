@@ -13307,10 +13307,12 @@
       "name": "Dwayne Campbell Dwayne Campbell",
       "social": "https://facebook.com/dac081260",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxqdl11egbafl8ykj77",
+      "convertedAt": "2026-12-16T16:59:23.906Z"
     },
     {
       "id": "prospect-muab66k2-31riz1",
@@ -48593,5 +48595,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-16T16:59:02.806Z"
+  "lastUpdated": "2026-12-16T16:59:26.325Z"
 }
