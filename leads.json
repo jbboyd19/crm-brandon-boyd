@@ -31802,7 +31802,27 @@
       "addedAt": "2026-12-16T16:57:57.391Z",
       "prospectSourceId": "prospect-muab66k2-wmf3q2",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxqdjqq9aka9gn2a1n",
+      "name": "DW Davis DW Davis",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/musgtc",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T16:58:23.889Z",
+      "prospectSourceId": "prospect-muab66k2-q11x2l",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-16T16:57:57.391Z"
+  "lastUpdated": "2026-12-16T16:58:23.890Z"
 }
