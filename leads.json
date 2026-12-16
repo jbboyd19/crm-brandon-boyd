@@ -31982,7 +31982,27 @@
       "addedAt": "2026-12-16T17:42:56.062Z",
       "prospectSourceId": "prospect-muab66k2-f5uft2",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxqfh0yfap1sqob9kn8",
+      "name": "Dylan White Dylan White",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dylan.white.71697",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T17:52:16.407Z",
+      "prospectSourceId": "prospect-muab66k2-5fmffb",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-16T17:42:56.063Z"
+  "lastUpdated": "2026-12-16T17:52:16.407Z"
 }
