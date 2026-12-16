@@ -13447,10 +13447,12 @@
       "name": "Earvin Minton Earvin Minton",
       "social": "https://facebook.com/network.city",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxqfiuvm43teqejtqtm",
+      "convertedAt": "2026-12-16T17:53:41.843Z"
     },
     {
       "id": "prospect-muab66k2-4l30oe",
@@ -48553,5 +48555,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-16T17:53:24.423Z"
+  "lastUpdated": "2026-12-16T17:53:44.034Z"
 }
