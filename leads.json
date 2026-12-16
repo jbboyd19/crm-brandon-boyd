@@ -31882,7 +31882,27 @@
       "addedAt": "2026-12-16T17:00:14.590Z",
       "prospectSourceId": "prospect-muab66k2-wdgi3a",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxqdx7qq309ha7ghsmu",
+      "name": "Dwayne L Townsend Sr. Dwayne L Townsend Sr.",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dwaynetaxdudetownsend",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T17:08:52.466Z",
+      "prospectSourceId": "prospect-muab66k2-y2u3ep",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-16T17:00:14.591Z"
+  "lastUpdated": "2026-12-16T17:08:52.466Z"
 }
