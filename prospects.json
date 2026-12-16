@@ -13279,10 +13279,12 @@
       "name": "Dustin Murdock Dustin Murdock",
       "social": "https://facebook.com/dustin.murdock918",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxqdj6a7lsj3x9hv9hp",
+      "convertedAt": "2026-12-16T16:57:57.391Z"
     },
     {
       "id": "prospect-muab66k2-q11x2l",
@@ -48601,5 +48603,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-16T16:57:38.325Z"
+  "lastUpdated": "2026-12-16T16:57:59.420Z"
 }
