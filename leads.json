@@ -31762,7 +31762,27 @@
       "addedAt": "2026-12-15T22:16:51.770Z",
       "prospectSourceId": "prospect-muab66k2-4p5ktn",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxqdiovd718ckv8d409",
+      "name": "Dustin DeVaughn Dustin DeVaughn",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/dusty.devaughn",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T16:57:34.826Z",
+      "prospectSourceId": "prospect-muab66k2-4t4uie",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-15T22:16:51.771Z"
+  "lastUpdated": "2026-12-16T16:57:34.826Z"
 }
