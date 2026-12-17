@@ -32222,7 +32222,27 @@
       "addedAt": "2026-12-17T18:59:10.172Z",
       "prospectSourceId": "prospect-muab66k2-al5hbf",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxrxbcvsuereo4vta9q",
+      "name": "Eddie De La Rosa Eddie De La Rosa",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/officialeddiedelarosa",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T18:59:31.192Z",
+      "prospectSourceId": "prospect-muab66k2-sfjawt",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-17T18:59:10.172Z"
+  "lastUpdated": "2026-12-17T18:59:31.193Z"
 }
