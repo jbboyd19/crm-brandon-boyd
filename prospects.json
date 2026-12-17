@@ -13545,10 +13545,12 @@
       "name": "Ed Webler Ed Webler",
       "social": "https://facebook.com/edwardnwebler",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxrx9l17jvxggjrrhso",
+      "convertedAt": "2026-12-17T18:58:08.443Z"
     },
     {
       "id": "prospect-muab66k2-996pzo",
@@ -48555,5 +48557,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-17T18:57:41.845Z"
+  "lastUpdated": "2026-12-17T18:58:09.952Z"
 }
