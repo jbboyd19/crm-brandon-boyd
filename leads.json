@@ -32262,7 +32262,27 @@
       "addedAt": "2026-12-17T18:59:49.625Z",
       "prospectSourceId": "prospect-muab66k2-bcahhu",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxrxc77he7tvar6muj4",
+      "name": "Eddie Harvey Eddie Harvey",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/eddielharvey",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T19:00:10.493Z",
+      "prospectSourceId": "prospect-muab66k2-f8g876",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-17T18:59:49.625Z"
+  "lastUpdated": "2026-12-17T19:00:10.494Z"
 }
