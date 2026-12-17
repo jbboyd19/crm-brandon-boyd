@@ -32102,7 +32102,27 @@
       "addedAt": "2026-12-17T18:56:38.344Z",
       "prospectSourceId": "prospect-muab66k2-aixek4",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxrx81ltmjjxqf4e13r",
+      "name": "Ed Martin Ed Martin",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/ed.martin.3994",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T18:56:56.609Z",
+      "prospectSourceId": "prospect-muab66k2-c2q9jp",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-17T18:56:38.344Z"
+  "lastUpdated": "2026-12-17T18:56:56.609Z"
 }
