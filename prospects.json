@@ -13559,10 +13559,12 @@
       "name": "Eddie Beck Eddie Beck",
       "social": "https://facebook.com/eddie.beck.127",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxrxa9rwnvd1l0s06of",
+      "convertedAt": "2026-12-17T18:58:40.508Z"
     },
     {
       "id": "prospect-muab66k2-al5hbf",
@@ -48557,5 +48559,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-17T18:58:09.952Z"
+  "lastUpdated": "2026-12-17T18:58:42.062Z"
 }
