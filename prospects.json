@@ -13657,10 +13657,12 @@
       "name": "Eddie Smith Eddie Smith",
       "social": "https://facebook.com/eddie.smith.301092",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxrxdyv3gn5ihcxb7f",
+      "convertedAt": "2026-12-17T19:01:32.992Z"
     },
     {
       "id": "prospect-muab66k3-dgmw0c",
@@ -48559,5 +48561,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-17T19:01:04.118Z"
+  "lastUpdated": "2026-12-17T19:01:34.525Z"
 }
