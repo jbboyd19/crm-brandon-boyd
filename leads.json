@@ -32302,7 +32302,27 @@
       "addedAt": "2026-12-17T19:00:27.908Z",
       "prospectSourceId": "prospect-muab66k2-j6hzmy",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxrxdawllyr5pyop5i",
+      "name": "Eddie Shoots Eddie Shoots",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/eddie.shoots",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T19:01:01.942Z",
+      "prospectSourceId": "prospect-muab66k2-b7uuhs",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-17T19:00:27.909Z"
+  "lastUpdated": "2026-12-17T19:01:01.942Z"
 }
