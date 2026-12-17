@@ -13461,10 +13461,12 @@
       "name": "Ebuka James Ebuka James",
       "social": "https://facebook.com/bukins",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxrx6cck7tcqwib9dld",
+      "convertedAt": "2026-12-17T18:55:37.221Z"
     },
     {
       "id": "prospect-muab66k2-pym06p",
@@ -48555,5 +48557,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-16T17:53:44.034Z"
+  "lastUpdated": "2026-12-17T18:55:39.674Z"
 }
