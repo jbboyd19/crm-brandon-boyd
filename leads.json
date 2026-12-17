@@ -32202,7 +32202,27 @@
       "addedAt": "2026-12-17T18:58:40.508Z",
       "prospectSourceId": "prospect-muab66k2-996pzo",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxrxawnwcdzzus1vr8e",
+      "name": "Eddie Brown Eddie Brown",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/eddie.brown.908347",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T18:59:10.172Z",
+      "prospectSourceId": "prospect-muab66k2-al5hbf",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-17T18:58:40.508Z"
+  "lastUpdated": "2026-12-17T18:59:10.172Z"
 }
