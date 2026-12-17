@@ -32322,7 +32322,27 @@
       "addedAt": "2026-12-17T19:01:01.942Z",
       "prospectSourceId": "prospect-muab66k2-b7uuhs",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxrxdyv3gn5ihcxb7f",
+      "name": "Eddie Smith Eddie Smith",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/eddie.smith.301092",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T19:01:32.992Z",
+      "prospectSourceId": "prospect-muab66k2-usrhow",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-17T19:01:01.942Z"
+  "lastUpdated": "2026-12-17T19:01:32.992Z"
 }
