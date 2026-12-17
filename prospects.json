@@ -13643,10 +13643,12 @@
       "name": "Eddie Shoots Eddie Shoots",
       "social": "https://facebook.com/eddie.shoots",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxrxdawllyr5pyop5i",
+      "convertedAt": "2026-12-17T19:01:01.942Z"
     },
     {
       "id": "prospect-muab66k2-usrhow",
@@ -48557,5 +48559,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-17T19:00:43.223Z"
+  "lastUpdated": "2026-12-17T19:01:04.118Z"
 }
