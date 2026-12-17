@@ -13615,10 +13615,12 @@
       "name": "Eddie Harvey Eddie Harvey",
       "social": "https://facebook.com/eddielharvey",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxrxc77he7tvar6muj4",
+      "convertedAt": "2026-12-17T19:00:10.493Z"
     },
     {
       "id": "prospect-muab66k2-j6hzmy",
@@ -48565,5 +48567,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-17T18:59:51.513Z"
+  "lastUpdated": "2026-12-17T19:00:12.500Z"
 }
