@@ -32042,7 +32042,27 @@
       "addedAt": "2026-12-16T17:53:41.842Z",
       "prospectSourceId": "prospect-muab66k2-nr7lpn",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxrx6cck7tcqwib9dld",
+      "name": "Ebuka James Ebuka James",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/bukins",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T18:55:37.220Z",
+      "prospectSourceId": "prospect-muab66k2-4l30oe",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-16T17:53:41.843Z"
+  "lastUpdated": "2026-12-17T18:55:37.221Z"
 }
