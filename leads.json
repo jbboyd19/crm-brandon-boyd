@@ -32182,7 +32182,27 @@
       "addedAt": "2026-12-17T18:58:08.443Z",
       "prospectSourceId": "prospect-muab66k2-mwth70",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxrxa9rwnvd1l0s06of",
+      "name": "Eddie Beck Eddie Beck",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/eddie.beck.127",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T18:58:40.508Z",
+      "prospectSourceId": "prospect-muab66k2-996pzo",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-17T18:58:08.444Z"
+  "lastUpdated": "2026-12-17T18:58:40.508Z"
 }
