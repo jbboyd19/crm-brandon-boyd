@@ -32122,7 +32122,27 @@
       "addedAt": "2026-12-17T18:56:56.609Z",
       "prospectSourceId": "prospect-muab66k2-c2q9jp",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxrx8e9vgn5w5n0yg3k",
+      "name": "Ed Movsesian Ed Movsesian",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/ed.movsesian",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T18:57:13.027Z",
+      "prospectSourceId": "prospect-muab66k2-d5ztbf",
+      "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
     }
   ],
-  "lastUpdated": "2026-12-17T18:56:56.609Z"
+  "lastUpdated": "2026-12-17T18:57:13.028Z"
 }
