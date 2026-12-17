@@ -13503,10 +13503,12 @@
       "name": "Ed Martin Ed Martin",
       "social": "https://facebook.com/ed.martin.3994",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.162Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxrx81ltmjjxqf4e13r",
+      "convertedAt": "2026-12-17T18:56:56.609Z"
     },
     {
       "id": "prospect-muab66k2-d5ztbf",
@@ -48549,5 +48551,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-17T18:56:39.996Z"
+  "lastUpdated": "2026-12-17T18:56:58.747Z"
 }
