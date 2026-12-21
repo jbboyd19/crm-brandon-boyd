@@ -32522,7 +32522,27 @@
       "addedAt": "2026-12-21T16:47:04.003Z",
       "prospectSourceId": "prospect-muab66k3-3gh4la",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "mxxicxwwkqu96cegp3",
+      "name": "Edgard Vásquez Edgard Vásquez",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/vasquezchacone",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-21",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-21",
+      "dateAdded": "2026-12-21",
+      "addedAt": "2026-12-21T16:47:27.920Z",
+      "prospectSourceId": "prospect-muab66k3-gu7obs",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-21T16:47:04.004Z"
+  "lastUpdated": "2026-12-21T16:47:27.921Z"
 }
