@@ -13811,10 +13811,12 @@
       "name": "Edgars Ozols Edgars Ozols",
       "social": "https://facebook.com/GoGoedd",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxxidfv68r2yj7ii9iu",
+      "convertedAt": "2026-12-21T16:47:51.186Z"
     },
     {
       "id": "prospect-muab66k3-66xnw0",
@@ -48569,5 +48571,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-21T16:47:30.423Z"
+  "lastUpdated": "2026-12-21T16:47:54.507Z"
 }
