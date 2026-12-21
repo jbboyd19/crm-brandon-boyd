@@ -32342,7 +32342,27 @@
       "addedAt": "2026-12-17T19:01:32.992Z",
       "prospectSourceId": "prospect-muab66k2-usrhow",
       "prospectUploadedAt": "2026-09-20T21:08:26.162Z"
+    },
+    {
+      "id": "mxxi7tt94sho5pfgzef",
+      "name": "Eddy Azpiri Eddy Azpiri",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/eddy.azpiri",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-21",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-21",
+      "dateAdded": "2026-12-21",
+      "addedAt": "2026-12-21T16:43:29.325Z",
+      "prospectSourceId": "prospect-muab66k3-dgmw0c",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-17T19:01:32.992Z"
+  "lastUpdated": "2026-12-21T16:43:29.326Z"
 }
