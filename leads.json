@@ -32442,7 +32442,27 @@
       "addedAt": "2026-12-21T16:45:15.938Z",
       "prospectSourceId": "prospect-muab66k3-gwbhz9",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "mxxiangfnx9zqgm86lp",
+      "name": "Edgar Francisco Edgar Francisco",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/ralf.pena",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-21",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-21",
+      "dateAdded": "2026-12-21",
+      "addedAt": "2026-12-21T16:45:41.055Z",
+      "prospectSourceId": "prospect-muab66k3-gqr5cx",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-21T16:45:15.939Z"
+  "lastUpdated": "2026-12-21T16:45:41.056Z"
 }
