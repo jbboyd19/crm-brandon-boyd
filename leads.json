@@ -32402,7 +32402,27 @@
       "addedAt": "2026-12-21T16:44:29.657Z",
       "prospectSourceId": "prospect-muab66k3-0d6j0b",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "mxxi9lmuiyzxe66bwx",
+      "name": "Eddy McGuire Eddy McGuire",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/EddyMcGuireSEAR",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-21",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-21",
+      "dateAdded": "2026-12-21",
+      "addedAt": "2026-12-21T16:44:52.038Z",
+      "prospectSourceId": "prospect-muab66k3-oy9mgk",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-21T16:44:29.657Z"
+  "lastUpdated": "2026-12-21T16:44:52.039Z"
 }
