@@ -32362,7 +32362,27 @@
       "addedAt": "2026-12-21T16:43:29.325Z",
       "prospectSourceId": "prospect-muab66k3-dgmw0c",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "mxxi8e2t1q8yr7y1qoe",
+      "name": "Eddy Hernandez Eddy Hernandez",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/ALLIN430",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-21",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-21",
+      "dateAdded": "2026-12-21",
+      "addedAt": "2026-12-21T16:43:55.589Z",
+      "prospectSourceId": "prospect-muab66k3-da6zzb",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-21T16:43:29.326Z"
+  "lastUpdated": "2026-12-21T16:43:55.590Z"
 }
