@@ -32382,7 +32382,27 @@
       "addedAt": "2026-12-21T16:43:55.589Z",
       "prospectSourceId": "prospect-muab66k3-da6zzb",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "mxxi94d4rlxsnc5u3pl",
+      "name": "Eddy Martinez Martínez Eddy Martinez Martínez",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/eddy.martinez.336",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-21",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-21",
+      "dateAdded": "2026-12-21",
+      "addedAt": "2026-12-21T16:44:29.657Z",
+      "prospectSourceId": "prospect-muab66k3-0d6j0b",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-21T16:43:55.590Z"
+  "lastUpdated": "2026-12-21T16:44:29.657Z"
 }
