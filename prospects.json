@@ -13727,10 +13727,12 @@
       "name": "Eddy Mendez Eddy Mendez",
       "social": "https://facebook.com/edwin.rivera.7161",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxxia42qvlsycrw7r5s",
+      "convertedAt": "2026-12-21T16:45:15.938Z"
     },
     {
       "id": "prospect-muab66k3-gqr5cx",
@@ -48569,5 +48571,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-21T16:44:55.400Z"
+  "lastUpdated": "2026-12-21T16:45:18.720Z"
 }
