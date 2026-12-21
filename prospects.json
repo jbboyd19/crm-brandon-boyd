@@ -13741,10 +13741,12 @@
       "name": "Edgar Francisco Edgar Francisco",
       "social": "https://facebook.com/ralf.pena",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxxiangfnx9zqgm86lp",
+      "convertedAt": "2026-12-21T16:45:41.055Z"
     },
     {
       "id": "prospect-muab66k3-wo9tnl",
@@ -48571,5 +48573,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-21T16:45:18.720Z"
+  "lastUpdated": "2026-12-21T16:45:43.952Z"
 }
