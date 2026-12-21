@@ -32422,7 +32422,27 @@
       "addedAt": "2026-12-21T16:44:52.038Z",
       "prospectSourceId": "prospect-muab66k3-oy9mgk",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "mxxia42qvlsycrw7r5s",
+      "name": "Eddy Mendez Eddy Mendez",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/edwin.rivera.7161",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-21",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-21",
+      "dateAdded": "2026-12-21",
+      "addedAt": "2026-12-21T16:45:15.938Z",
+      "prospectSourceId": "prospect-muab66k3-gwbhz9",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-21T16:44:52.039Z"
+  "lastUpdated": "2026-12-21T16:45:15.939Z"
 }
