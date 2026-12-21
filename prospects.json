@@ -13685,10 +13685,12 @@
       "name": "Eddy Hernandez Eddy Hernandez",
       "social": "https://facebook.com/ALLIN430",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxxi8e2t1q8yr7y1qoe",
+      "convertedAt": "2026-12-21T16:43:55.590Z"
     },
     {
       "id": "prospect-muab66k3-0d6j0b",
@@ -48563,5 +48565,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-21T16:43:33.059Z"
+  "lastUpdated": "2026-12-21T16:43:58.163Z"
 }
