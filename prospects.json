@@ -13699,10 +13699,12 @@
       "name": "Eddy Martinez Martínez Eddy Martinez Martínez",
       "social": "https://facebook.com/eddy.martinez.336",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "mxxi94d4rlxsnc5u3pl",
+      "convertedAt": "2026-12-21T16:44:29.657Z"
     },
     {
       "id": "prospect-muab66k3-oy9mgk",
@@ -48565,5 +48567,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-21T16:43:58.163Z"
+  "lastUpdated": "2026-12-21T16:44:31.881Z"
 }
