@@ -32462,7 +32462,27 @@
       "addedAt": "2026-12-21T16:45:41.055Z",
       "prospectSourceId": "prospect-muab66k3-gqr5cx",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "mxxib5eossolhnn1xzn",
+      "name": "Edgar Pelayo Edgar Pelayo",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/edgar.pelayo.96",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-21",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-21",
+      "dateAdded": "2026-12-21",
+      "addedAt": "2026-12-21T16:46:04.320Z",
+      "prospectSourceId": "prospect-muab66k3-wo9tnl",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-21T16:45:41.056Z"
+  "lastUpdated": "2026-12-21T16:46:04.321Z"
 }
