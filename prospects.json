@@ -13763,18 +13763,6 @@
       "convertedAt": "2026-12-21T16:46:04.321Z"
     },
     {
-      "id": "prospect-muab66k3-yolkta",
-      "firstName": "Edgar Rico",
-      "lastName": "Edgar Rico",
-      "name": "Edgar Rico Edgar Rico",
-      "social": "https://facebook.com/edgarrico094",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k3-or18nt",
       "firstName": "Edgar Sopalo",
       "lastName": "Edgar Sopalo",
@@ -48575,5 +48563,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-21T16:46:07.261Z"
+  "lastUpdated": "2026-12-21T16:46:22.503Z"
 }
