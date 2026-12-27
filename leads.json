@@ -32575,12 +32575,12 @@
       "temperature": "Hot",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-26",
-      "nextFollowUp": "2026-12-28",
+      "nextFollowUp": null,
       "notes": "",
-      "lastModified": "2026-12-26",
+      "lastModified": "2026-12-27",
       "dateAdded": "2026-12-26",
       "addedAt": "2026-12-26T19:03:28.055Z"
     }
   ],
-  "lastUpdated": "2026-12-26T19:04:17.266Z"
+  "lastUpdated": "2026-12-27T16:53:34.492Z"
 }
