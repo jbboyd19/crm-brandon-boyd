@@ -13993,10 +13993,12 @@
       "name": "Edwin Toledo Edwin Toledo",
       "social": "https://facebook.com/Karistea",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "my7k40nd0eds4e8chhnq",
+      "convertedAt": "2026-12-28T17:34:12.553Z"
     },
     {
       "id": "prospect-muab66k3-8anspn",
@@ -48559,5 +48561,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-28T17:33:02.600Z"
+  "lastUpdated": "2026-12-28T17:34:14.731Z"
 }
