@@ -13867,10 +13867,12 @@
       "name": "Edmund Ricker Edmund Ricker",
       "social": "https://facebook.com/edmund.ricker",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "my7fbo3880ookeelwm8",
+      "convertedAt": "2026-12-28T15:20:11.444Z"
     },
     {
       "id": "prospect-muab66k3-4xjke1",
@@ -48565,5 +48567,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-28T15:19:55.364Z"
+  "lastUpdated": "2026-12-28T15:20:13.846Z"
 }
