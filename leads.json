@@ -32820,7 +32820,27 @@
       "addedAt": "2026-12-28T17:32:50.436Z",
       "prospectSourceId": "prospect-muab66k3-cg9hig",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "my7k40nd0eds4e8chhnq",
+      "name": "Edwin Toledo Edwin Toledo",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/Karistea",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-28",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-28",
+      "dateAdded": "2026-12-28",
+      "addedAt": "2026-12-28T17:34:12.553Z",
+      "prospectSourceId": "prospect-muab66k3-g8ytnj",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-28T17:32:50.436Z"
+  "lastUpdated": "2026-12-28T17:34:12.554Z"
 }
