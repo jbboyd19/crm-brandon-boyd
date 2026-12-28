@@ -32760,7 +32760,27 @@
       "addedAt": "2026-12-28T17:31:28.787Z",
       "prospectSourceId": "prospect-muab66k3-mmi2af",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "my7k0wkj0r1cwsz1ty08",
+      "name": "Edward Jones Edward Jones",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/edward.g.jones.1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-28",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-28",
+      "dateAdded": "2026-12-28",
+      "addedAt": "2026-12-28T17:31:47.299Z",
+      "prospectSourceId": "prospect-muab66k3-nwchgl",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-28T17:31:28.787Z"
+  "lastUpdated": "2026-12-28T17:31:47.299Z"
 }
