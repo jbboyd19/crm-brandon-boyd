@@ -32600,7 +32600,27 @@
       "addedAt": "2026-12-28T15:18:53.425Z",
       "prospectSourceId": "prospect-muab66k3-66xnw0",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "my7fajc4o5fqv3cs3hs",
+      "name": "Edin F. Azemi Edin F. Azemi",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/edingg",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-28",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-28",
+      "dateAdded": "2026-12-28",
+      "addedAt": "2026-12-28T15:19:18.628Z",
+      "prospectSourceId": "prospect-muab66k3-rebxus",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-28T15:18:53.426Z"
+  "lastUpdated": "2026-12-28T15:19:18.629Z"
 }
