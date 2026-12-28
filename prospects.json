@@ -13881,10 +13881,12 @@
       "name": "Eduardo Castro Eduardo Castro",
       "social": "https://facebook.com/lalo.caztro",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "my7fc3qm6yz1h1dxsb",
+      "convertedAt": "2026-12-28T15:20:31.727Z"
     },
     {
       "id": "prospect-muab66k3-hfcvih",
@@ -48567,5 +48569,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-28T15:20:13.846Z"
+  "lastUpdated": "2026-12-28T15:20:33.299Z"
 }
