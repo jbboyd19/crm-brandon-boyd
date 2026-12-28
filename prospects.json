@@ -13965,10 +13965,12 @@
       "name": "Edwin Diamond Edwin Diamond",
       "social": "https://facebook.com/edwin.diamond.9",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "my7k1mjct0stzxrw15",
+      "convertedAt": "2026-12-28T17:32:20.953Z"
     },
     {
       "id": "prospect-muab66k3-cg9hig",
@@ -48567,5 +48569,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-28T17:32:05.269Z"
+  "lastUpdated": "2026-12-28T17:32:22.690Z"
 }
