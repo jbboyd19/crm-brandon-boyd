@@ -13839,10 +13839,12 @@
       "name": "Edin F. Azemi Edin F. Azemi",
       "social": "https://facebook.com/edingg",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "my7fajc4o5fqv3cs3hs",
+      "convertedAt": "2026-12-28T15:19:18.628Z"
     },
     {
       "id": "prospect-muab66k3-hsfvy5",
@@ -48573,5 +48575,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-28T15:18:56.042Z"
+  "lastUpdated": "2026-12-28T15:19:20.608Z"
 }
