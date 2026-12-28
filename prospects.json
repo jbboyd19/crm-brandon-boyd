@@ -13847,18 +13847,6 @@
       "convertedAt": "2026-12-28T15:19:18.628Z"
     },
     {
-      "id": "prospect-muab66k3-hsfvy5",
-      "firstName": "Edip S Tushi",
-      "lastName": "Edip S Tushi",
-      "name": "Edip S Tushi Edip S Tushi",
-      "social": "https://facebook.com/edip.tushi",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k3-9l3x80",
       "firstName": "Edmon Z Manguda",
       "lastName": "Edmon Z Manguda",
@@ -48575,5 +48563,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-28T15:19:20.608Z"
+  "lastUpdated": "2026-12-28T15:19:36.826Z"
 }
