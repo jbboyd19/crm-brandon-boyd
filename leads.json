@@ -32620,7 +32620,27 @@
       "addedAt": "2026-12-28T15:19:18.628Z",
       "prospectSourceId": "prospect-muab66k3-rebxus",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "my7fba4wv70ioeay9jp",
+      "name": "Edmon Z Manguda Edmon Z Manguda",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/edmon.z.manguda",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-28",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-28",
+      "dateAdded": "2026-12-28",
+      "addedAt": "2026-12-28T15:19:53.360Z",
+      "prospectSourceId": "prospect-muab66k3-9l3x80",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-28T15:19:18.629Z"
+  "lastUpdated": "2026-12-28T15:19:53.361Z"
 }
