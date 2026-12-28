@@ -13987,18 +13987,6 @@
       "convertedAt": "2026-12-28T17:32:50.436Z"
     },
     {
-      "id": "prospect-muab66k3-f3qoud",
-      "firstName": "Edwin Pauga",
-      "lastName": "Edwin Pauga",
-      "name": "Edwin Pauga Edwin Pauga",
-      "social": "https://facebook.com/THEEpolypreneur",
-      "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
-      "uploadedDate": "2026-09-20",
-      "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
-    },
-    {
       "id": "prospect-muab66k3-g8ytnj",
       "firstName": "Edwin Toledo",
       "lastName": "Edwin Toledo",
@@ -48571,5 +48559,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-28T17:32:52.402Z"
+  "lastUpdated": "2026-12-28T17:33:02.600Z"
 }
