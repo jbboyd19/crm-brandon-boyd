@@ -13937,10 +13937,12 @@
       "name": "Edward Esp Edward Esp",
       "social": "https://facebook.com/espedward",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "my7k0iabifx6094fdqh",
+      "convertedAt": "2026-12-28T17:31:28.787Z"
     },
     {
       "id": "prospect-muab66k3-nwchgl",
@@ -48575,5 +48577,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-28T17:30:57.411Z"
+  "lastUpdated": "2026-12-28T17:31:30.690Z"
 }
