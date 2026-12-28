@@ -32680,7 +32680,27 @@
       "addedAt": "2026-12-28T15:20:31.727Z",
       "prospectSourceId": "prospect-muab66k3-4xjke1",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "my7fcixvwkc566y89qc",
+      "name": "Eduardo Garcia Eduardo Garcia",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/eduardo.garcia.645433",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-28",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-28",
+      "dateAdded": "2026-12-28",
+      "addedAt": "2026-12-28T15:20:51.427Z",
+      "prospectSourceId": "prospect-muab66k3-hfcvih",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-28T15:20:31.727Z"
+  "lastUpdated": "2026-12-28T15:20:51.427Z"
 }
