@@ -13853,10 +13853,12 @@
       "name": "Edmon Z Manguda Edmon Z Manguda",
       "social": "https://facebook.com/edmon.z.manguda",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "my7fba4wv70ioeay9jp",
+      "convertedAt": "2026-12-28T15:19:53.360Z"
     },
     {
       "id": "prospect-muab66k3-thknk0",
@@ -48563,5 +48565,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-28T15:19:36.826Z"
+  "lastUpdated": "2026-12-28T15:19:55.364Z"
 }
