@@ -13951,10 +13951,12 @@
       "name": "Edward Jones Edward Jones",
       "social": "https://facebook.com/edward.g.jones.1",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "my7k0wkj0r1cwsz1ty08",
+      "convertedAt": "2026-12-28T17:31:47.299Z"
     },
     {
       "id": "prospect-muab66k3-fanc03",
@@ -48577,5 +48579,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-28T17:31:30.690Z"
+  "lastUpdated": "2026-12-28T17:31:49.208Z"
 }
