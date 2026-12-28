@@ -32580,7 +32580,27 @@
       "lastModified": "2026-12-27",
       "dateAdded": "2026-12-26",
       "addedAt": "2026-12-26T19:03:28.055Z"
+    },
+    {
+      "id": "my7f9zw1j7h13dxyfaa",
+      "name": "Edimilson Teixeira Edimilson Teixeira",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/EdimilsonG4S",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-28",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-28",
+      "dateAdded": "2026-12-28",
+      "addedAt": "2026-12-28T15:18:53.425Z",
+      "prospectSourceId": "prospect-muab66k3-66xnw0",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-27T16:53:34.492Z"
+  "lastUpdated": "2026-12-28T15:18:53.426Z"
 }
