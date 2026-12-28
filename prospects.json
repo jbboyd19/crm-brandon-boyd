@@ -13895,10 +13895,12 @@
       "name": "Eduardo Garcia Eduardo Garcia",
       "social": "https://facebook.com/eduardo.garcia.645433",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "my7fcixvwkc566y89qc",
+      "convertedAt": "2026-12-28T15:20:51.427Z"
     },
     {
       "id": "prospect-muab66k3-xqjktf",
@@ -48569,5 +48571,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-28T15:20:33.299Z"
+  "lastUpdated": "2026-12-28T15:20:53.235Z"
 }
