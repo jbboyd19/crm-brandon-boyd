@@ -32940,7 +32940,27 @@
       "addedAt": "2026-12-29T15:13:29.463Z",
       "prospectSourceId": "prospect-muab66k3-q4wwz7",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "my8ujachuq2etou0ow",
+      "name": "El Sanchez El Sanchez",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/rico.sanchez.9406",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-29",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-29",
+      "dateAdded": "2026-12-29",
+      "addedAt": "2026-12-29T15:13:47.297Z",
+      "prospectSourceId": "prospect-muab66k3-a9c5zu",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-29T15:13:29.463Z"
+  "lastUpdated": "2026-12-29T15:13:47.297Z"
 }
