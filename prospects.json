@@ -14063,10 +14063,12 @@
       "name": "El Chapito Sanchez El Chapito Sanchez",
       "social": "https://facebook.com/el.chapito.sanchez.2025",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "my8uiwl27ssr9aqqy8d",
+      "convertedAt": "2026-12-29T15:13:29.463Z"
     },
     {
       "id": "prospect-muab66k3-a9c5zu",
@@ -48569,5 +48571,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-29T15:13:09.190Z"
+  "lastUpdated": "2026-12-29T15:13:31.576Z"
 }
