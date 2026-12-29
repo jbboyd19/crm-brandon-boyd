@@ -32860,7 +32860,27 @@
       "addedAt": "2026-12-28T17:34:36.206Z",
       "prospectSourceId": "prospect-muab66k3-8anspn",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "my8uh4pyiem0dmjppbp",
+      "name": "Efren Medina Ceja Efren Medina Ceja",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/efren.medinaceja",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-29",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-29",
+      "dateAdded": "2026-12-29",
+      "addedAt": "2026-12-29T15:12:06.695Z",
+      "prospectSourceId": "prospect-muab66k3-uvo5ta",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-28T17:34:36.207Z"
+  "lastUpdated": "2026-12-29T15:12:06.695Z"
 }
