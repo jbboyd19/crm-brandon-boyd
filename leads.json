@@ -32880,7 +32880,27 @@
       "addedAt": "2026-12-29T15:12:06.695Z",
       "prospectSourceId": "prospect-muab66k3-uvo5ta",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "my8uhygdmvb2bydjh",
+      "name": "Ejiro Agbroko Ejiro Agbroko",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/ejiro.wilson",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-29",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-29",
+      "dateAdded": "2026-12-29",
+      "addedAt": "2026-12-29T15:12:45.229Z",
+      "prospectSourceId": "prospect-muab66k3-wfmvi8",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-29T15:12:06.695Z"
+  "lastUpdated": "2026-12-29T15:12:45.230Z"
 }
