@@ -14035,10 +14035,12 @@
       "name": "Ejiro Agbroko Ejiro Agbroko",
       "social": "https://facebook.com/ejiro.wilson",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "my8uhygdmvb2bydjh",
+      "convertedAt": "2026-12-29T15:12:45.229Z"
     },
     {
       "id": "prospect-muab66k3-so55s6",
@@ -48565,5 +48567,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-29T15:12:09.247Z"
+  "lastUpdated": "2026-12-29T15:12:47.850Z"
 }
