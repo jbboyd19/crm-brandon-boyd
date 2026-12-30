@@ -32960,7 +32960,27 @@
       "addedAt": "2026-12-29T15:13:47.297Z",
       "prospectSourceId": "prospect-muab66k3-a9c5zu",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "myai4ohdxbtkd8o7x2",
+      "name": "Elad Pdn Elad Pdn",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/DelaPdn",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-30",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-30",
+      "dateAdded": "2026-12-30",
+      "addedAt": "2026-12-30T19:02:02.737Z",
+      "prospectSourceId": "prospect-muab66k3-1afc9t",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-29T15:13:47.297Z"
+  "lastUpdated": "2026-12-30T19:02:02.738Z"
 }
