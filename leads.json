@@ -32980,7 +32980,27 @@
       "addedAt": "2026-12-30T19:02:02.737Z",
       "prospectSourceId": "prospect-muab66k3-1afc9t",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "myai5p62rtm4hzcqohj",
+      "name": "Elaine Washington Elaine Washington",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/elaine.washington.902",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-30",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-30",
+      "dateAdded": "2026-12-30",
+      "addedAt": "2026-12-30T19:02:50.283Z",
+      "prospectSourceId": "prospect-muab66k3-1472d3",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-30T19:02:02.738Z"
+  "lastUpdated": "2026-12-30T19:02:50.283Z"
 }
