@@ -14105,10 +14105,12 @@
       "name": "Elaine Washington Elaine Washington",
       "social": "https://facebook.com/elaine.washington.902",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "myai5p62rtm4hzcqohj",
+      "convertedAt": "2026-12-30T19:02:50.283Z"
     },
     {
       "id": "prospect-muab66k3-q2dg9d",
@@ -48563,5 +48565,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-30T19:02:31.434Z"
+  "lastUpdated": "2026-12-30T19:02:51.874Z"
 }
