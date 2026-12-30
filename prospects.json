@@ -14133,10 +14133,12 @@
       "name": "Elijah Stu Elijah Stu",
       "social": "https://facebook.com/elijahstu.0",
       "source": "Facebook Friends Upload - 2026-09-20",
-      "status": "Unprocessed",
+      "status": "Converted",
       "uploadedDate": "2026-09-20",
       "uploadedAt": "2026-09-20T21:08:26.163Z",
-      "notes": ""
+      "notes": "",
+      "convertedLeadId": "myai6o3iur5yxm35e6o",
+      "convertedAt": "2026-12-30T19:03:35.551Z"
     },
     {
       "id": "prospect-muab66k3-ufesj4",
@@ -48567,5 +48569,5 @@
       "notes": ""
     }
   ],
-  "lastUpdated": "2026-12-30T19:03:13.597Z"
+  "lastUpdated": "2026-12-30T19:03:37.535Z"
 }
