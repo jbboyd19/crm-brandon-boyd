@@ -33000,7 +33000,27 @@
       "addedAt": "2026-12-30T19:02:50.283Z",
       "prospectSourceId": "prospect-muab66k3-1472d3",
       "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
+    },
+    {
+      "id": "myai65v4k2jcmnno4s",
+      "name": "Elceid Ata Elceid Ata",
+      "email": "",
+      "phone": "",
+      "social": "https://facebook.com/elceid.ata",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-30",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-30",
+      "dateAdded": "2026-12-30",
+      "addedAt": "2026-12-30T19:03:11.921Z",
+      "prospectSourceId": "prospect-muab66k3-q2dg9d",
+      "prospectUploadedAt": "2026-09-20T21:08:26.163Z"
     }
   ],
-  "lastUpdated": "2026-12-30T19:02:50.283Z"
+  "lastUpdated": "2026-12-30T19:03:11.921Z"
 }
